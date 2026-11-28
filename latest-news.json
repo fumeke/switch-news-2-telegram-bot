@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-28T19:31:04.526713Z",
+  "updatedAt": "2026-11-28T20:01:06.520693Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Los mejores juegos de Nintendo Switch 2 para jugar sin prisa: títulos relajantes para desconectar del estrés diario",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/los-mejores-juegos-de-nintendo-switch-2-para-jugar-sin-prisa-titulos-relajantes-para-desconectar-del-estres-diario/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-11-28T20:01:04Z"
+    },
     {
       "title": "Zelda: Ocarina of Time y EA Sports FC 27 siguen liderando los tops ventas del momento en las eShop de Nintendo Switch 2 y Nintendo Switch (28/11/26)",
       "url": "https://www.nintenderos.com/nintendo-switch-2/zelda-ocarina-of-time-y-ea-sports-fc-27-siguen-liderando-los-tops-ventas-del-momento-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-28-11-26/",
@@ -15,13 +22,6 @@
       "source": "Vandal",
       "category": "Noticia",
       "publishedAt": "2026-11-28T17:01:30Z"
-    },
-    {
-      "title": "Los desarrolladores de Path of Exile 2 quieren llevarlo a Switch 2, pero depende de Nintendo",
-      "url": "https://vandal.elespanol.com/noticia/2026332012/los-desarrolladores-de-path-of-exile-2-quieren-llevarlo-a-switch-2-pero-depende-de-nintendo/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-11-28T17:01:28Z"
     }
   ]
 }
