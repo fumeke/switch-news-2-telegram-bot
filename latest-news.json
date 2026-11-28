@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-28T14:01:32.170301Z",
+  "updatedAt": "2026-11-28T17:01:31.223785Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "De Ocarina of Time a Majora’s Mask: el maravilloso reto de un solo año",
-      "url": "https://vandal.elespanol.com/noticia/2026332007/de-ocarina-of-time-a-majoras-mask-el-maravilloso-reto-de-un-solo-ano/",
+      "title": "Ubisoft quiere sentar las bases del futuro de Rayman con su nuevo remake y poner orden en el universo de la saga",
+      "url": "https://vandal.elespanol.com/noticia/2026332011/ubisoft-quiere-sentar-las-bases-del-futuro-de-rayman-con-su-nuevo-remake-y-poner-orden-en-el-universo-de-la-saga/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-11-28T17:01:30Z"
+    },
+    {
+      "title": "Los desarrolladores de Path of Exile 2 quieren llevarlo a Switch 2, pero depende de Nintendo",
+      "url": "https://vandal.elespanol.com/noticia/2026332012/los-desarrolladores-de-path-of-exile-2-quieren-llevarlo-a-switch-2-pero-depende-de-nintendo/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-11-28T17:01:28Z"
+    },
+    {
+      "title": "Silksong se fija en un clásico de Nintendo en su nuevo DLC gratis y este gameplay de Sea of Sorrow lo demuestra",
+      "url": "https://vandal.elespanol.com/noticia/2026332013/silksong-se-fija-en-un-clasico-de-nintendo-en-su-nuevo-dlc-gratis-y-este-gameplay-de-sea-of-sorrow-lo-demuestra/",
       "source": "Vandal",
       "category": "Confirmado",
-      "publishedAt": "2026-11-28T14:01:31Z"
-    },
-    {
-      "title": "Las ofertas del Black Friday de Raylo significan que puedes conseguir una PS5 con GTA 6 y otras consolas de inmediato por menos de £ 20 al mes",
-      "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
-      "source": "IGN",
-      "category": "Noticia",
-      "publishedAt": "2026-11-28T14:01:28Z"
-    },
-    {
-      "title": "Pokémon Viento y Oleaje sigue siendo el juego más esperado del momento en Japón",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/pokemon-viento-y-oleaje-sigue-siendo-el-juego-mas-esperado-del-momento-en-japon/",
-      "source": "Nintenderos",
-      "category": "Rumor",
-      "publishedAt": "2026-11-28T14:01:26Z"
+      "publishedAt": "2026-11-28T17:01:26Z"
     }
   ]
 }
