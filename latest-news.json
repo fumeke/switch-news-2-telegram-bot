@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-28T17:01:31.223785Z",
+  "updatedAt": "2026-11-28T19:31:04.526713Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Zelda: Ocarina of Time y EA Sports FC 27 siguen liderando los tops ventas del momento en las eShop de Nintendo Switch 2 y Nintendo Switch (28/11/26)",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/zelda-ocarina-of-time-y-ea-sports-fc-27-siguen-liderando-los-tops-ventas-del-momento-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-28-11-26/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-11-28T19:31:03Z"
+    },
     {
       "title": "Ubisoft quiere sentar las bases del futuro de Rayman con su nuevo remake y poner orden en el universo de la saga",
       "url": "https://vandal.elespanol.com/noticia/2026332011/ubisoft-quiere-sentar-las-bases-del-futuro-de-rayman-con-su-nuevo-remake-y-poner-orden-en-el-universo-de-la-saga/",
@@ -15,13 +22,6 @@
       "source": "Vandal",
       "category": "Noticia",
       "publishedAt": "2026-11-28T17:01:28Z"
-    },
-    {
-      "title": "Silksong se fija en un clásico de Nintendo en su nuevo DLC gratis y este gameplay de Sea of Sorrow lo demuestra",
-      "url": "https://vandal.elespanol.com/noticia/2026332013/silksong-se-fija-en-un-clasico-de-nintendo-en-su-nuevo-dlc-gratis-y-este-gameplay-de-sea-of-sorrow-lo-demuestra/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-11-28T17:01:26Z"
     }
   ]
 }
