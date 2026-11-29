@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-29T11:01:17.795927Z",
+  "updatedAt": "2026-11-29T14:01:19.715557Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Zelda: Ocarina of Time revela los ingeniosos trucos con los que Nintendo superó las limitaciones de Nintendo 64",
+      "url": "https://www.nintenderos.com/2026/11/zelda-ocarina-of-time-revela-los-ingeniosos-trucos-con-los-que-nintendo-supero-las-limitaciones-de-nintendo-64/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-11-29T14:01:18Z"
+    },
+    {
+      "title": "Reportaje: \"Los grandes juegos quedan enterrados todo el tiempo\": ¿Valdrá la pena la apuesta de Mouse Work Dev por Switch 2?",
+      "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-11-29T14:01:16Z"
+    },
     {
       "title": "El paquete Nintendo Switch 2 \"Elige tu juego\" vuelve a estar disponible para el Black Friday",
       "url": "https://www.ign.com/articles/nintendo-switch-2-choose-your-game-console-deal-black-friday-sale-2026",
       "source": "IGN",
       "category": "Noticia",
       "publishedAt": "2026-11-29T11:01:16Z"
-    },
-    {
-      "title": "Todos los Juegos Gratis para Nintendo Switch 2 y Nintendo Switch (2026)",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/todos-juegos-gratis-nintendo-switch/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-11-29T11:01:14Z"
-    },
-    {
-      "title": "The Eminence In Shadow: Phantom Echoes trae la acción del anime Roguelite a Switch 2 en 2027",
-      "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-11-29T11:01:12Z"
     }
   ]
 }
