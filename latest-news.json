@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-29T19:31:07.042590Z",
+  "updatedAt": "2026-11-29T20:01:19.685126Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Ubisoft reconoce uno de los puntos débiles de Rayman Legends y quiere solucionarlo con su ambicioso remake",
+      "url": "https://vandal.elespanol.com/noticia/2026333012/ubisoft-reconoce-uno-de-los-puntos-debiles-de-rayman-legends-y-quiere-solucionarlo-con-su-ambicioso-remake/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-11-29T20:01:15Z"
+    },
+    {
+      "title": "The Wolf Among Us Remastered confirma su tamaño de descarga y precio oficial en Nintendo Switch",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/the-wolf-among-us-remastered-confirma-su-tamano-de-descarga-y-precio-oficial-en-nintendo-switch/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-11-29T20:01:14Z"
+    },
     {
       "title": "Nintendo Switch 2 y Nintendo Switch tienen rebajados todos estos juegos RPG en sus eShop, incluyendo The Witcher 3: Wild Hunt – Remastered y más",
       "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-2-y-nintendo-switch-tienen-rebajados-todos-estos-juegos-rpg-en-sus-eshop-incluyendo-the-witcher-3-wild-hunt-remastered-y-mas/",
       "source": "Nintenderos",
       "category": "Noticia",
       "publishedAt": "2026-11-29T19:31:05Z"
-    },
-    {
-      "title": "40 juegos de carreras rebajados en las eShop de Nintendo Switch 2 y Nintendo Switch que arrasan en este momento",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/40-juegos-de-carreras-rebajados-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-que-arrasan-en-este-momento/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-11-29T17:01:18Z"
-    },
-    {
-      "title": "Fatal Fury: City of the Wolves detalla la llegada de Reina de Tekken y más",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/fatal-fury-city-of-the-wolves-detalla-la-llegada-de-reina-de-tekken-y-mas/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-11-29T17:01:16Z"
     }
   ]
 }
