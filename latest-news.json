@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-29T17:01:19.470791Z",
+  "updatedAt": "2026-11-29T19:31:07.042590Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Nintendo Switch 2 y Nintendo Switch tienen rebajados todos estos juegos RPG en sus eShop, incluyendo The Witcher 3: Wild Hunt – Remastered y más",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-2-y-nintendo-switch-tienen-rebajados-todos-estos-juegos-rpg-en-sus-eshop-incluyendo-the-witcher-3-wild-hunt-remastered-y-mas/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-11-29T19:31:05Z"
+    },
     {
       "title": "40 juegos de carreras rebajados en las eShop de Nintendo Switch 2 y Nintendo Switch que arrasan en este momento",
       "url": "https://www.nintenderos.com/nintendo-switch-2/40-juegos-de-carreras-rebajados-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-que-arrasan-en-este-momento/",
@@ -15,13 +22,6 @@
       "source": "Nintenderos",
       "category": "Confirmado",
       "publishedAt": "2026-11-29T17:01:16Z"
-    },
-    {
-      "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition detalla sus precios y tamaño de descarga",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/xenoblade-chronicles-3-nintendo-switch-2-edition-detalla-sus-precios-y-tamano-de-descarga/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-11-29T17:01:14Z"
     }
   ]
 }
