@@ -598,7 +598,7 @@ def weekly_story_icon(title: str, status: str) -> str:
         return "👀"
     if DIRECT_TERMS.search(title or ""):
         return "🎬"
-    if RELEASE_TERMS.search(title or ""):
+    if RELEASE_TERMS.search(title or "") or re.search(r"\blanzamiento\b", title or "", re.I):
         return "📅"
     if re.search(r"\b(?:update|actualizaci[oó]n|patch|parche)\b", title or "", re.I):
         return "🛠"
@@ -607,22 +607,68 @@ def weekly_story_icon(title: str, status: str) -> str:
     return "🎮"
 
 
-def build_weekly_digest(rows: list) -> str:
-    heading = "La noticia clave de la semana" if len(rows) == 1 else f"Las {len(rows)} noticias clave de la semana"
-    parts = [f"🏆 <b>{heading}</b>", "", "Lo esencial de Nintendo Switch 2, sin ruido y en un solo mensaje.", ""]
-    number_icons = ("1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣")
+def weekly_story_label(title: str, status: str) -> str:
+    if status == "rumor":
+        return "Rumor"
+    if DIRECT_TERMS.search(title or ""):
+        return "Nintendo Direct"
+    if RELEASE_TERMS.search(title or "") or re.search(r"\blanzamiento\b", title or "", re.I):
+        return "Lanzamiento"
+    if re.search(r"\b(?:update|actualizaci[oó]n|patch|parche)\b", title or "", re.I):
+        return "Actualización"
+    return "Confirmado" if status == "confirmado" else "Destacado"
+
+
+def compact_digest_title(title: str, limit: int = 90) -> str:
+    title = re.sub(r"\s+", " ", title or "").strip()
+    if len(title) <= limit:
+        return title
+    shortened = title[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,.;:–—-")
+    return f"{shortened}…"
+
+
+def weekly_date_range(now: datetime) -> str:
+    start = now.date() - timedelta(days=6)
+    end = now.date()
+    if start.year == end.year and start.month == end.month:
+        return f"{start.day}–{end.day} de {SPANISH_MONTH_NAMES[end.month]} de {end.year}"
+    if start.year == end.year:
+        return (
+            f"{start.day} de {SPANISH_MONTH_NAMES[start.month]}–"
+            f"{end.day} de {SPANISH_MONTH_NAMES[end.month]} de {end.year}"
+        )
+    return (
+        f"{start.day} de {SPANISH_MONTH_NAMES[start.month]} de {start.year}–"
+        f"{end.day} de {SPANISH_MONTH_NAMES[end.month]} de {end.year}"
+    )
+
+
+def build_weekly_digest(rows: list, now: datetime = None) -> str:
+    now = now or local_now()
+    intro = "La noticia que definió la semana" if len(rows) == 1 else f"Las {len(rows)} noticias que definieron la semana"
+    parts = [
+        "🏆 <b>LA SEMANA EN SWITCH 2</b>",
+        f"<i>{weekly_date_range(now)}</i>",
+        "",
+        f"{intro} 👇",
+        "",
+    ]
+    number_icons = ("🥇", "2️⃣", "3️⃣", "4️⃣", "5️⃣")
     for index, row in enumerate(rows):
         title, link, source, relevance, status, reliability, other_sources, hot, useful, low = row
-        icon = weekly_story_icon(title, status)
-        label = "Confirmado" if status == "confirmado" else ("Rumor" if status == "rumor" else "Destacado")
+        display_title = compact_digest_title(title)
+        label = weekly_story_label(title, status)
         parts.append(
-            f'{number_icons[index]} {icon} <b><a href="{html.escape(link, quote=True)}">'
-            f'{html.escape(title)}</a></b>\n   {label} · {html.escape(source)}'
+            f'{number_icons[index]} <b><a href="{html.escape(link, quote=True)}">'
+            f'{html.escape(display_title)}</a></b>\n'
+            f'<i>{html.escape(source)} · {label}</i>'
         )
-        if index < len(rows) - 1:
+        if index == 0 and len(rows) > 1:
+            parts.extend(["", "━━━━━━━━━━━━", ""])
+        elif index < len(rows) - 1:
             parts.append("")
     parts.extend(["", "💬 <i>¿Cuál ha sido para ti la noticia de la semana?</i>"])
-    return "\n".join(parts)[:4096]
+    return "\n".join(parts)
 
 
 def smart_deduplicate_stories(stories: Iterable[Story]) -> List[Story]:
@@ -1395,7 +1441,7 @@ def send_weekly_digest(conn: sqlite3.Connection, dry_run: bool = False) -> None:
     rows = select_weekly_digest_rows(conn, now)
     if not rows:
         return
-    message = build_weekly_digest(rows)
+    message = build_weekly_digest(rows, now=now)
     if dry_run:
         logger.info("Dry-run del resumen semanal:\n%s", message)
         return

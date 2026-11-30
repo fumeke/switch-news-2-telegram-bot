@@ -371,13 +371,36 @@ def test_weekly_digest_format_is_attractive_and_escapes_html():
     rows = [("Zelda & <Hyrule>", "https://example.com/?a=1&b=2", "Fuente & Co", 9,
              "confirmado", 3, "", 0, 0, 0)]
 
-    message = bot.build_weekly_digest(rows)
+    now = datetime(2026, 11, 29, 20, 0, tzinfo=ZoneInfo("Europe/Madrid"))
+    message = bot.build_weekly_digest(rows, now=now)
 
-    assert "🏆 <b>La noticia clave de la semana</b>" in message
-    assert "1️⃣ ✅" in message
+    assert "🏆 <b>LA SEMANA EN SWITCH 2</b>" in message
+    assert "<i>23–29 de noviembre de 2026</i>" in message
+    assert "La noticia que definió la semana 👇" in message
+    assert "🥇 <b><a " in message
     assert "Zelda &amp; &lt;Hyrule&gt;" in message
     assert 'href="https://example.com/?a=1&amp;b=2"' in message
-    assert "Confirmado · Fuente &amp; Co" in message
+    assert "<i>Fuente &amp; Co · Confirmado</i>" in message
+
+
+def test_weekly_digest_highlights_first_story_and_compacts_long_titles():
+    long_title = "Nintendo anuncia " + "una noticia muy importante para todos los jugadores " * 4
+    rows = [
+        (long_title, "https://example.com/1", "Nintendo", 10, "confirmado", 3, "", 0, 0, 0),
+        ("Metroid Prime 4 confirma su fecha de lanzamiento", "https://example.com/2", "Fuente", 9,
+         "confirmado", 3, "", 0, 0, 0),
+    ]
+
+    message = bot.build_weekly_digest(
+        rows, now=datetime(2026, 11, 29, 20, 0, tzinfo=ZoneInfo("Europe/Madrid"))
+    )
+
+    assert "Las 2 noticias que definieron la semana 👇" in message
+    assert message.count("━━━━━━━━━━━━") == 1
+    assert "…</a></b>" in message
+    assert "2️⃣ <b><a " in message
+    assert "Fuente · Lanzamiento" in message
+    assert len(message) < 4096
 
 
 def test_public_news_feed_contains_three_recent_distinct_stories(tmp_path):
