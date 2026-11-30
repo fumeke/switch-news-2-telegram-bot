@@ -100,9 +100,9 @@ RSS_FEEDS = [
         "en", "Nintendo (oficial)", 3,
     ),
     FeedConfig("https://www.nintenderos.com/feed/", "es", "Nintenderos"),
-    FeedConfig("https://www.hobbyconsolas.com/feed", "es", "Hobby Consolas"),
-    FeedConfig("https://www.vidaextra.com/feed", "es", "VidaExtra"),
-    FeedConfig("https://www.meristation.com/feed", "es", "MeriStation"),
+    FeedConfig("https://www.hobbyconsolas.com/rss/", "es", "Hobby Consolas"),
+    FeedConfig("https://www.vidaextra.com/index.xml", "es", "VidaExtra"),
+    FeedConfig("https://as.com/rss/meristation/portada.xml", "es", "MeriStation"),
     FeedConfig("https://news.google.com/rss/search?q=Nintendo+Switch+2+lang:es&hl=es&gl=ES&ceid=ES:es", "es", "Google News", 1),
     FeedConfig("https://vandal.elespanol.com/xml.cgi?type=noticias&format=feed", "es", "Vandal"),
     FeedConfig("https://www.nextn.es/feed/", "es", "NextN"),
@@ -438,8 +438,14 @@ def extract_image(entry) -> str:
 def fetch_feed(config: FeedConfig) -> List[Story]:
     logger.info("Leyendo feed: %s", config.url)
     feed = feedparser.parse(config.url, request_headers={"User-Agent": "SwitchNewsTelegramBot/2.0"})
+    status = getattr(feed, "status", None)
+    if status is not None and status >= 400:
+        raise RuntimeError(f"HTTP {status} al leer {config.url}")
     if feed.bozo:
-        logger.warning("Feed con errores: %s - %s", config.url, getattr(feed, "bozo_exception", "desconocido"))
+        error = getattr(feed, "bozo_exception", "desconocido")
+        if not feed.entries:
+            raise RuntimeError(f"RSS inválido o inaccesible en {config.url}: {error}")
+        logger.warning("Feed con errores recuperables: %s - %s", config.url, error)
     stories = []
     for entry in feed.entries:
         entry_id = entry.get("id") or entry.get("link")

@@ -7,6 +7,41 @@ from zoneinfo import ZoneInfo
 import switch_news_bot as bot
 
 
+def test_spanish_feed_urls_use_current_rss_endpoints():
+    urls = {config.name: config.url for config in bot.RSS_FEEDS}
+    assert urls["Hobby Consolas"] == "https://www.hobbyconsolas.com/rss/"
+    assert urls["VidaExtra"] == "https://www.vidaextra.com/index.xml"
+    assert urls["MeriStation"] == "https://as.com/rss/meristation/portada.xml"
+
+
+def test_fetch_feed_rejects_http_errors(monkeypatch):
+    response = bot.feedparser.FeedParserDict(status=404, bozo=1, entries=[])
+    response.bozo_exception = ValueError("not a feed")
+    monkeypatch.setattr(bot.feedparser, "parse", lambda *args, **kwargs: response)
+
+    config = bot.FeedConfig("https://example.com/old-feed", name="Example")
+    try:
+        bot.fetch_feed(config)
+    except RuntimeError as exc:
+        assert str(exc) == "HTTP 404 al leer https://example.com/old-feed"
+    else:
+        raise AssertionError("Un error HTTP no debe considerarse un feed vacío")
+
+
+def test_fetch_feed_rejects_unparseable_empty_response(monkeypatch):
+    response = bot.feedparser.FeedParserDict(bozo=1, entries=[])
+    response.bozo_exception = ValueError("invalid XML")
+    monkeypatch.setattr(bot.feedparser, "parse", lambda *args, **kwargs: response)
+
+    config = bot.FeedConfig("https://example.com/broken.xml", name="Example")
+    try:
+        bot.fetch_feed(config)
+    except RuntimeError as exc:
+        assert "RSS inválido o inaccesible" in str(exc)
+    else:
+        raise AssertionError("Una respuesta inválida no debe considerarse un feed vacío")
+
+
 def test_new_subscriber_notification_filters_and_escapes(monkeypatch):
     monkeypatch.setattr(bot, "ADMIN_CHAT_ID", " admin ")
     monkeypatch.setattr(bot, "TELEGRAM_CHAT_ID", "@channel")
