@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-30T19:31:08.360792Z",
+  "updatedAt": "2026-11-30T20:01:14.173518Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Rayman Legends Retold lanza tráiler centrado en el tema One More Time",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/rayman-legends-retold-lanza-trailer-centrado-en-el-tema-one-more-time/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-11-30T20:01:11Z"
+    },
     {
       "title": "Animal Crossing vuelve a ser el protagonista de SEA LIFE Benalmádena con una nueva colaboración con Nintendo",
       "url": "https://vandal.elespanol.com/noticia/2026334021/animal-crossing-vuelve-a-ser-el-protagonista-de-sea-life-benalmadena-con-una-nueva-colaboracion-con-nintendo/",
@@ -15,13 +22,6 @@
       "source": "Nintenderos",
       "category": "Confirmado",
       "publishedAt": "2026-11-30T19:31:05Z"
-    },
-    {
-      "title": "Kirby and the World Beyond podría llegar en una tarjeta llave a Nintendo Switch 2, según el registro taiwanés",
-      "url": "https://www.hobbyconsolas.com/videojuegos/kirby-and-the-world-beyond-podria-llegar-una-tarjeta-llave-nintendo-switch-2-segun-registro-taiwanes_7067783_0.html",
-      "source": "Hobby Consolas",
-      "category": "Rumor",
-      "publishedAt": "2026-11-30T19:31:02Z"
     }
   ]
 }
