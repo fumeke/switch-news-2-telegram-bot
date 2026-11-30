@@ -139,7 +139,7 @@ RELEASE_TERMS = re.compile(
     re.I,
 )
 NON_GAME_RELEASE_TITLES = re.compile(
-    r"\b(?:gu[ií]a|lista de|todas? las|canciones?|notas se ha llevado|ofrece m[aá]s detalles|"
+    r"\b(?:gu[ií]a|resumen|todos los anuncios|lista de|todas? las|canciones?|notas se ha llevado|ofrece m[aá]s detalles|"
     r"v[ií]deo oficial|todo lo que (?:debes|necesitas) saber)\b",
     re.I,
 )
@@ -309,7 +309,12 @@ def parse_release_date(text: str):
 
 
 def release_name_from_title(title: str) -> str:
-    cleaned = re.sub(r"^(?:confirmed|confirmado|oficial|noticia)[:\s-]+", "", clean_text(title), flags=re.I)
+    cleaned = re.sub(
+        r"^(?:confirmed|confirmado|anunciad[oa]|oficial|noticia)[:\s-]+",
+        "",
+        clean_text(title),
+        flags=re.I,
+    )
     call_of_duty = re.search(
         r"\b(Call Of Duty)\b.*?\b(Modern Warfare\s+\d+)\b", cleaned, re.I
     )
@@ -327,6 +332,7 @@ def release_name_from_title(title: str) -> str:
     # Los feeds suelen publicar varias noticias sobre un lanzamiento el mismo día.
     # Extraemos el juego de esas construcciones antes de usar el titular entero.
     subject_patterns = (
+        r"^tras .+?,\s*(.+?)\s+por fin\b",
         r"^el director de (.+?)\s+(?:elogia|habla|explica|detalla|comenta)\b",
         r"^(?:nuevos?\s+)?gameplays? de (.+?)\s+(?:en|para)\s+(?:nintendo\s+)?switch\s*2\b",
         r"^someten .*?\b(?:demo|versi[oó]n) de (.+?)\s+(?:en|para)\s+(?:nintendo\s+)?switch\s*2\b",
@@ -341,9 +347,11 @@ def release_name_from_title(title: str) -> str:
             cleaned = match.group(1).strip(" :-–—")
             break
 
+    cleaned = re.sub(r"^el prometedor (?:crpg|rpg|juego)\s+", "", cleaned, flags=re.I)
+
     prefix = re.split(
         r"\b(?:launches|releases|arrives|release date|llega(?:rá)?|se lanza|sale a la venta|"
-        r"fecha de lanzamiento|anuncia|confirma|detalla|presenta|lanza|estrena|brilla|"
+        r"fecha de lanzamiento|ya tiene fecha|por fin tiene|anuncia|confirma|detalla|presenta|lanza|estrena|brilla|"
         r"ya ha estrenado|permite|recibe)\b",
         cleaned,
         maxsplit=1,
@@ -360,8 +368,10 @@ def valid_switch_2_release_name(name: str) -> bool:
     normalized = title_key(name)
     return (
         len(normalized) >= 3
+        and len(name.split()) <= 14
         and normalized not in UNCONFIRMED_SWITCH_2_GAMES
         and not NON_GAME_RELEASE_TITLES.search(name)
+        and not re.search(r"\b(?:and|de|of|se|the|tiene|y)$", name, re.I)
     )
 
 
@@ -1300,7 +1310,11 @@ def build_release_calendar(rows: list, now: datetime) -> str:
             parts.extend(["", f"<b>{SPANISH_MONTH_NAMES[parsed.month].capitalize()} {parsed.year}</b>"])
             current_month = month_key
         parts.append(f"• {parsed.day} de {SPANISH_MONTH_NAMES[parsed.month]} — {html.escape(name)}")
-    return "\n".join(parts)[:4096]
+    # Telegram limita el texto a 4096 caracteres. Quitar filas completas evita
+    # cortar un nombre a mitad y mantiene siempre el formato «fecha — nombre».
+    while len("\n".join(parts)) > 4096:
+        parts.pop()
+    return "\n".join(parts)
 
 
 def sync_release_calendar(conn: sqlite3.Connection, dry_run: bool = False) -> None:

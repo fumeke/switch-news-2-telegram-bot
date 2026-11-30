@@ -616,6 +616,26 @@ def test_release_names_are_reduced_to_the_game_in_news_headlines():
     ) == "Call Of Duty: Modern Warfare 4"
 
 
+def test_release_names_are_cleaned_from_calendar_headlines():
+    cases = {
+        "Anunciado Yooka-Laylee and the Impossible Lair: Definitive Edition":
+            "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+        "Fate/EXTRA Record ya tiene fecha y llegará a Nintendo Switch 2":
+            "Fate/EXTRA Record",
+        "El prometedor CRPG Warhammer 40,000: Dark Heresy llega a Switch 2":
+            "Warhammer 40,000: Dark Heresy",
+        "Tras diez años de espera, Witchbrook por fin tiene fecha de lanzamiento":
+            "Witchbrook",
+    }
+    for headline, expected in cases.items():
+        assert bot.release_name_from_title(headline) == expected
+
+    assert not bot.valid_switch_2_release_name(
+        "RESUMEN: Todos los anuncios del Indie World, con 23 juegos para Nintendo Switch y Switch 2"
+    )
+    assert not bot.valid_switch_2_release_name("Lucky Luke: The Lonesome Cowboy Collection se")
+
+
 def test_calendar_deduplicates_old_headlines_and_only_shows_date_and_game(tmp_path):
     conn = bot.create_database(str(tmp_path / "clean-calendar.db"))
     rows = [
@@ -686,6 +706,20 @@ def test_available_releases_link_to_amazon_with_affiliate_tag(tmp_path, monkeypa
     ) in message
     assert "Donkey Kong Bananza" not in message
     assert ">Metroid Prime 4</a>" not in message
+
+
+def test_release_calendar_never_cuts_a_release_line_at_telegram_limit():
+    rows = [
+        (f"Juego número {index} con un nombre suficientemente largo", "2027-01-28", "Fuente", "")
+        for index in range(100)
+    ]
+    message = bot.build_release_calendar(
+        rows, datetime(2026, 11, 30, 12, 0, tzinfo=ZoneInfo("Europe/Madrid"))
+    )
+
+    assert len(message) <= 4096
+    expected_lines = {f"• 28 de enero — {name}" for name, *_ in rows}
+    assert message.splitlines()[-1] in expected_lines
 
 
 def test_release_calendar_is_created_pinned_and_not_reedited_without_changes(tmp_path, monkeypatch):
