@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-01T19:31:32.369969Z",
+  "updatedAt": "2026-12-01T20:01:41.929917Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Nintendo confirma que Kirby and the World Beyond para Switch 2 llegará como Game Key Card en físico",
-      "url": "https://www.eurogamer.es/nintendo-confirma-que-kirby-and-the-world-beyond-para-switch-2-llegara-como-game-key-card-en-fisico",
-      "source": "Eurogamer.es",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-01T19:31:31Z"
-    },
-    {
-      "title": "Kirby y el mundo más allá serán una tarjeta clave del juego en Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2",
+      "title": "Antes de Demon Tides, el Demon Turf original recibirá una edición Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition",
       "source": "Nintendo Life",
       "category": "Confirmado",
-      "publishedAt": "2026-12-01T19:31:27Z"
+      "publishedAt": "2026-12-01T20:01:37Z"
     },
     {
-      "title": "La nueva actualización 1.1.3 para Zelda Ocarina of Time Remake en Switch 2 corrige un único (y molesto) bug",
-      "url": "https://www.hobbyconsolas.com/videojuegos/nueva-actualizacion-1-1-3-para-zelda-ocarina-of-time-remake-switch-2-corrige-un-unico-molesto-bug_7068246_0.html",
-      "source": "Hobby Consolas",
+      "title": "Guía: Próximos juegos y accesorios Nintendo Switch 2 para diciembre y enero de 2027",
+      "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-december-and-january-2027",
+      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-01T19:31:26Z"
+      "publishedAt": "2026-12-01T20:01:35Z"
+    },
+    {
+      "title": "Attack on Titan 3 lanza una demo en Nintendo Switch 2, PlayStation 5, Xbox Series y PC",
+      "url": "https://www.nextn.es/2026/12/attack-on-titan-3-demo-nintendo-switch-2-playstation-5-xbox-series-pc/",
+      "source": "NextN",
+      "category": "Noticia",
+      "publishedAt": "2026-12-01T20:01:32Z"
     }
   ]
 }
