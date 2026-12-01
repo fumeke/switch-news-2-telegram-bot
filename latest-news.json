@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-01T14:01:36.358126Z",
+  "updatedAt": "2026-12-01T19:31:32.369969Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Attack on Titan 3 ya tiene demo y lo celebra con un épico tráiler que repasa los mejores momentos del anime",
-      "url": "https://vandal.elespanol.com/noticia/2026335010/attack-on-titan-3-ya-tiene-demo-y-lo-celebra-con-un-epico-trailer-que-repasa-los-mejores-momentos-del-anime/",
-      "source": "Vandal",
+      "title": "Nintendo confirma que Kirby and the World Beyond para Switch 2 llegará como Game Key Card en físico",
+      "url": "https://www.eurogamer.es/nintendo-confirma-que-kirby-and-the-world-beyond-para-switch-2-llegara-como-game-key-card-en-fisico",
+      "source": "Eurogamer.es",
       "category": "Confirmado",
-      "publishedAt": "2026-12-01T14:01:35Z"
+      "publishedAt": "2026-12-01T19:31:31Z"
     },
     {
-      "title": "Bandai Namco actualiza mañana Dragon Ball: Sparking! Zero: ¿Qué cambia en el nuevo parche de diciembre?",
-      "url": "https://vandal.elespanol.com/noticia/2026335017/bandai-namco-actualiza-manana-dragon-ball-sparking-zero-que-cambia-en-el-nuevo-parche-de-diciembre/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-01T14:01:33Z"
-    },
-    {
-      "title": "Zelda: Ocarina del tiempo Ver. 1.1.3 En vivo en Switch 2, aquí están las notas del parche",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes",
+      "title": "Kirby y el mundo más allá serán una tarjeta clave del juego en Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2",
       "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-01T19:31:27Z"
+    },
+    {
+      "title": "La nueva actualización 1.1.3 para Zelda Ocarina of Time Remake en Switch 2 corrige un único (y molesto) bug",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nueva-actualizacion-1-1-3-para-zelda-ocarina-of-time-remake-switch-2-corrige-un-unico-molesto-bug_7068246_0.html",
+      "source": "Hobby Consolas",
       "category": "Noticia",
-      "publishedAt": "2026-12-01T14:01:29Z"
+      "publishedAt": "2026-12-01T19:31:26Z"
     }
   ]
 }
