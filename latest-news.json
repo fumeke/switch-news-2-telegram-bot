@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-02T11:01:49.691619Z",
+  "updatedAt": "2026-12-02T14:01:32.120953Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Palia detalla todas las novedades de su versión mejorada para Nintendo Switch 2 y otros contenidos en camino",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/palia-detalla-todas-las-novedades-de-su-version-mejorada-para-nintendo-switch-2-y-otros-contenidos-en-camino/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-02T11:01:48Z"
-    },
-    {
-      "title": "Kirby and the World Beyond contará con multijugador local y online para dos jugadores",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/kirby-and-the-world-beyond-contara-con-multijugador-local-y-online-para-dos-jugadores/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-02T11:01:46Z"
-    },
-    {
-      "title": "Greg Kasavin, director de Hades 2, elogia así el remake de Zelda: Ocarina of Time",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/greg-kasavin-director-de-hades-2-elogia-asi-el-remake-de-zelda-ocarina-of-time/",
-      "source": "Nintenderos",
+      "title": "Así es Roombattle, el divertido juego español de Nintendo Switch perfecto para las reuniones de estas Navidades",
+      "url": "https://vandal.elespanol.com/noticia/2026335029/asi-es-roombattle-el-divertido-juego-espanol-de-nintendo-switch-perfecto-para-las-reuniones-de-estas-navidades/",
+      "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-02T11:01:44Z"
+      "publishedAt": "2026-12-02T14:01:31Z"
+    },
+    {
+      "title": "Confirmado: Kirby and the World Beyond se lanza en formato físico con una Tarjeta llave",
+      "url": "https://vandal.elespanol.com/noticia/2026335028/confirmado-kirby-and-the-world-beyond-se-lanza-en-formato-fisico-con-una-tarjeta-llave/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-02T14:01:29Z"
+    },
+    {
+      "title": "Kirby también tendrá su propia edición especial de los mandos Joy-Con 2 para celebrar el estreno de su nuevo juego",
+      "url": "https://vandal.elespanol.com/noticia/2026335033/kirby-tambien-tendra-su-propia-edicion-especial-de-los-mandos-joycon-2-para-celebrar-el-estreno-de-su-nuevo-juego/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-02T14:01:27Z"
     }
   ]
 }
