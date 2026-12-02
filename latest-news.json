@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-02T14:01:32.120953Z",
+  "updatedAt": "2026-12-02T17:01:46.037352Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Así es Roombattle, el divertido juego español de Nintendo Switch perfecto para las reuniones de estas Navidades",
-      "url": "https://vandal.elespanol.com/noticia/2026335029/asi-es-roombattle-el-divertido-juego-espanol-de-nintendo-switch-perfecto-para-las-reuniones-de-estas-navidades/",
-      "source": "Vandal",
+      "title": "[Análisis] Monster Hunter Wilds para Nintendo Switch 2",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/analisis-monster-hunter-wilds-para-nintendo-switch-2/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-02T17:01:45Z"
+    },
+    {
+      "title": "El remake de Panzer Dragoon Zwei, uno de los juegos imprescindibles de Sega Saturn, ya tiene fecha de lanzamiento para enero de 2027",
+      "url": "https://www.hobbyconsolas.com/videojuegos/remake-panzer-dragoon-zwei-uno-los-juegos-imprescindibles-sega-saturn-ya-tiene-fecha-lanzamiento-para-enero-2027_7068771_0.html",
+      "source": "Hobby Consolas",
       "category": "Noticia",
-      "publishedAt": "2026-12-02T14:01:31Z"
+      "publishedAt": "2026-12-02T17:01:40Z"
     },
     {
-      "title": "Confirmado: Kirby and the World Beyond se lanza en formato físico con una Tarjeta llave",
-      "url": "https://vandal.elespanol.com/noticia/2026335028/confirmado-kirby-and-the-world-beyond-se-lanza-en-formato-fisico-con-una-tarjeta-llave/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-02T14:01:29Z"
-    },
-    {
-      "title": "Kirby también tendrá su propia edición especial de los mandos Joy-Con 2 para celebrar el estreno de su nuevo juego",
-      "url": "https://vandal.elespanol.com/noticia/2026335033/kirby-tambien-tendra-su-propia-edicion-especial-de-los-mandos-joycon-2-para-celebrar-el-estreno-de-su-nuevo-juego/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-02T14:01:27Z"
+      "title": "Pokémon Pokopia confirma una esperada función, novedades del evento navideño de Delibird y más contenido gratis",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/pokemon-pokopia-confirma-una-esperada-funcion-novedades-del-evento-navideno-de-delibird-y-mas-contenido-gratis/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-02T17:01:34Z"
     }
   ]
 }
