@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-03T17:01:56.642941Z",
+  "updatedAt": "2026-12-03T19:31:26.839540Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Disney Dreamlight Valley avanza la llegada de su actualización Ohana Holidays",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/disney-dreamlight-valley-avanza-la-llegada-de-su-actualizacion-ohana-holidays/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-03T17:01:55Z"
-    },
-    {
-      "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
-      "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-      "source": "Eurogamer",
+      "title": "Nintendo analizaría 'caso por caso' sus juegos para utilizar el formato de tarjeta llave, según un rumor",
+      "url": "https://vandal.elespanol.com/noticia/2026337018/nintendo-analizaria-caso-por-caso-sus-juegos-para-utilizar-el-formato-de-tarjeta-llave-segun-un-rumor/",
+      "source": "Vandal",
       "category": "Rumor",
-      "publishedAt": "2026-12-03T17:01:53Z"
+      "publishedAt": "2026-12-03T19:31:25Z"
     },
     {
-      "title": "Japanese Charts: Switch 2 Makes A Comeback, But Zelda Can't Reclaim The Top Spot",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-switch-2-makes-a-comeback-but-zelda-cant-reclaim-the-top-spot",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-03T17:01:51Z"
+      "title": "GTA 6 es el mayor lanzamiento en 'formato físico' desde Zelda: Tears of the Kingdom pese a no incluir un disco",
+      "url": "https://vandal.elespanol.com/noticia/2026337021/gta-6-es-el-mayor-lanzamiento-en-formato-fisico-desde-zelda-tears-of-the-kingdom-pese-a-no-incluir-un-disco/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-03T19:31:23Z"
+    },
+    {
+      "title": "My Hero Academia: All's Justice recibe dos nuevos luchadores y estrena demo en Nintendo Switch 2",
+      "url": "https://vandal.elespanol.com/noticia/2026337022/my-hero-academia-alls-justice-recibe-dos-nuevos-luchadores-y-estrena-demo-en-nintendo-switch-2/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-03T19:31:21Z"
     }
   ]
 }
