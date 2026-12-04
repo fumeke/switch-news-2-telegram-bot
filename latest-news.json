@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-04T19:31:22.713547Z",
+  "updatedAt": "2026-12-04T20:01:14.835837Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Metroid Ravenous se luce en un breve teaser con espectaculares secuencias de gameplay inéditas",
+      "url": "https://vandal.elespanol.com/noticia/2026338029/metroid-ravenous-se-luce-en-un-breve-teaser-con-espectaculares-secuencias-de-gameplay-ineditas/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-04T20:01:12Z"
+    },
+    {
+      "title": "Remothered: Red Nun's Legacy - Actualización de lujo para Nintendo Switch 2 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjBMamtJVTZoaGluM0VMNGpwNm9NWVgwd05oc2N2TkJEQkM4d3JYeldRRi12cy1VbV9yNjd5T0tQTlQ5QWN6ekVJM09Vd0xmdEhMeFNRTlJ5enk1V1FSQ3hmV29iN0RoNjdMTVZQUHNrVnpYODBjUUg1YU0tc0oxQnZFLVA1SXpYX2dwdXdmVmF5bC13cGxob3V3?oc=5",
+      "source": "Nintendo (oficial)",
+      "category": "Noticia",
+      "publishedAt": "2026-12-04T20:01:09Z"
+    },
     {
       "title": "Mouse: P.I. For Hire presenta oficialmente su DLC y confirma su fecha de lanzamiento y duración",
       "url": "https://vandal.elespanol.com/noticia/2026338009/mouse-pi-for-hire-presenta-oficialmente-su-dlc-y-confirma-su-fecha-de-lanzamiento-y-duracion/",
       "source": "Vandal",
       "category": "Confirmado",
       "publishedAt": "2026-12-04T19:31:21Z"
-    },
-    {
-      "title": "GTA 6 arrasó en su mes de estreno: fue el juego más vendido en GAME España durante noviembre",
-      "url": "https://vandal.elespanol.com/noticia/2026338011/gta-6-arraso-en-su-mes-de-estreno-fue-el-juego-mas-vendido-en-game-espana-durante-noviembre/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-04T19:31:19Z"
-    },
-    {
-      "title": "Ya disponible el 'Animal Crossing espacial' gratuito de los creadores de Genshin Impact",
-      "url": "https://vandal.elespanol.com/noticia/2026338015/ya-disponible-el-animal-crossing-espacial-gratuito-de-los-creadores-de-genshin-impact/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-04T19:31:17Z"
     }
   ]
 }
