@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-05T17:01:19.773462Z",
+  "updatedAt": "2026-12-05T19:31:09.431305Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Los 26 del 26: Dragon Quest VII Reimagined, el acertado regreso de un RPG icónico",
-      "url": "https://vandal.elespanol.com/noticia/2026339004/los-26-del-26-dragon-quest-vii-reimagined-el-acertado-regreso-de-un-rpg-iconico/",
-      "source": "Vandal",
+      "title": "7 juegos muy buenos de Switch y Switch 2 por 10 euros o menos, cada uno",
+      "url": "https://www.hobbyconsolas.com/videojuegos/7-juegos-muy-buenos-switch-switch-2-por-10-euros-menos-cada-uno_7070091_0.html",
+      "source": "Hobby Consolas",
       "category": "Noticia",
-      "publishedAt": "2026-12-05T17:01:18Z"
+      "publishedAt": "2026-12-05T19:31:08Z"
     },
     {
-      "title": "Jarro de agua fría para los fans: el regreso de Rayman 2 y 3 es posible, pero no hay nada planeado por ahora",
-      "url": "https://vandal.elespanol.com/noticia/2026339008/jarro-de-agua-fria-para-los-fans-el-regreso-de-rayman-2-y-3-es-posible-pero-no-hay-nada-planeado-por-ahora/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-05T17:01:16Z"
-    },
-    {
-      "title": "Metro 2033 Redux por 1,99€ y más juegos rebajados a menos de 2,50€ que arrasan en la eShop de Nintendo Switch 2 / Nintendo Switch",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/metro-2033-redux-por-199e-y-mas-juegos-rebajados-a-menos-de-250e-que-arrasan-en-la-eshop-de-nintendo-switch-2-nintendo-switch/",
+      "title": "Zelda: Ocarina of Time y El Profesor Layton lideran los tops ventas del momento en las eShop de Nintendo Switch 2 y Nintendo Switch (5/12/26)",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/zelda-ocarina-of-time-y-el-profesor-layton-lideran-los-tops-ventas-del-momento-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-5-12-26/",
       "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-05T17:01:14Z"
+      "publishedAt": "2026-12-05T19:31:05Z"
+    },
+    {
+      "title": "Resident Evil Veronica estará en los Game Awards 2026",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/resident-evil-veronica-estara-en-los-game-awards-2026/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-05T19:31:03Z"
     }
   ]
 }
