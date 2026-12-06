@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-06T08:01:03.011600Z",
+  "updatedAt": "2026-12-06T11:03:44.961869Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Las mejores ofertas de hoy: consola Nintendo Switch 2, Onimusha: Way of the Sword, Metáfora: ReFantazio y más",
+      "url": "https://www.ign.com/articles/best-deals-for-december-5-2026",
+      "source": "IGN",
+      "category": "Noticia",
+      "publishedAt": "2026-12-06T11:03:43Z"
+    },
     {
       "title": "7 juegos muy buenos de Switch y Switch 2 por 10 euros o menos, cada uno",
       "url": "https://www.hobbyconsolas.com/videojuegos/7-juegos-muy-buenos-switch-switch-2-por-10-euros-menos-cada-uno_7070091_0.html",
@@ -15,13 +22,6 @@
       "source": "Nintenderos",
       "category": "Noticia",
       "publishedAt": "2026-12-05T19:31:05Z"
-    },
-    {
-      "title": "Resident Evil Veronica estará en los Game Awards 2026",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/resident-evil-veronica-estara-en-los-game-awards-2026/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-05T19:31:03Z"
     }
   ]
 }
