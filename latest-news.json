@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-06T14:01:31.132823Z",
+  "updatedAt": "2026-12-06T17:01:20.263215Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Persona 4 Revival llegará más tarde a Nintendo Switch 2 por cuestiones de optimización y otros detalles de su desarrollo",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/persona-4-revival-llegara-mas-tarde-a-nintendo-switch-2-por-cuestiones-de-optimizacion-y-otros-detalles-de-su-desarrollo/",
+      "title": "Artículo: Los placeres proustianos de las nuevas versiones de videojuegos",
+      "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-06T17:01:19Z"
+    },
+    {
+      "title": "Más de 20 shooters rebajados en las eShop de Nintendo Switch 2 / Nintendo Switch que triunfan ahora mismo",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/mas-de-20-shooters-rebajados-en-las-eshop-de-nintendo-switch-2-nintendo-switch-que-triunfan-ahora-mismo/",
       "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-06T14:01:30Z"
+      "category": "Noticia",
+      "publishedAt": "2026-12-06T17:01:17Z"
     },
     {
-      "title": "Los 26 del 26: Resident Evil Requiem, el mejor homenaje a los 30 años de una saga que sabe reinventarse",
-      "url": "https://vandal.elespanol.com/noticia/2026340002/los-26-del-26-resident-evil-requiem-el-mejor-homenaje-a-los-30-anos-de-una-saga-que-sabe-reinventarse/",
-      "source": "Vandal",
+      "title": "Persona 4 Revival llega más tarde a Nintendo Switch 2 por la optimmización, ya que la vieron \"imposible\" y casi \"nos dimos por vencidos\"",
+      "url": "https://www.hobbyconsolas.com/videojuegos/persona-4-revival-llega-mas-tarde-nintendo-switch-2-por-optimmizacion-ya-que-vieron-imposible-casi-nos-dimos-por-vencidos_7070333_0.html",
+      "source": "Hobby Consolas",
       "category": "Noticia",
-      "publishedAt": "2026-12-06T14:01:28Z"
-    },
-    {
-      "title": "Parece un bonito simulador de granjas, pero también es un oscuro juego de terror: así es Village in the Shade",
-      "url": "https://vandal.elespanol.com/noticia/2026340003/parece-un-bonito-simulador-de-granjas-pero-tambien-es-un-oscuro-juego-de-terror-asi-es-village-in-the-shade/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-06T14:01:25Z"
+      "publishedAt": "2026-12-06T17:01:15Z"
     }
   ]
 }
