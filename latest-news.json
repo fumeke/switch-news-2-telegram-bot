@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-07T14:01:24.252147Z",
+  "updatedAt": "2026-12-07T17:01:33.445455Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Guía de cocina Xenoblade Chronicles 3 – Switch 2 Edition: cómo preparar recetas, usar doblones nopon y desbloquear todos los platos",
-      "url": "https://www.nintenderos.com/2026/12/guia-de-cocina-xenoblade-chronicles-3-switch-2-edition-como-preparar-recetas-usar-doblones-nopon-y-desbloquear-todos-los-platos/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-07T14:01:23Z"
-    },
-    {
-      "title": "Fire Emblem: Fortune's Weave recibirá su segundo contenido del Pase de Expansión, y una actualización gratuita que te permitirá jugar como un personaje de la serie clásica, la próxima semana.",
-      "url": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
-      "source": "Eurogamer",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-07T14:01:21Z"
-    },
-    {
-      "title": "La secuela Switch 2 de Cassette Beasts se mezcla con el lanzamiento de marzo de 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release",
+      "title": "Revisión: Trabajo con mouse (Switch 2): cooperativo o en solitario, este Cheesefest en modo mouse rezuma encanto",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/mouse-work",
       "source": "Nintendo Life",
       "category": "Confirmado",
-      "publishedAt": "2026-12-07T14:01:17Z"
+      "publishedAt": "2026-12-07T17:01:32Z"
+    },
+    {
+      "title": "Clases en Xenoblade Chronicles 3 – Switch 2 Edition: cómo cambiar, subir de nivel y desbloquear todas las artes y poderes",
+      "url": "https://www.nintenderos.com/2026/12/clases-en-xenoblade-chronicles-3-switch-2-edition-como-cambiar-subir-de-nivel-y-desbloquear-todas-las-artes-y-poderes/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-07T17:01:30Z"
+    },
+    {
+      "title": "Inazuma Eleven: Victory Road confirma esta nueva demo en camino",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/inazuma-eleven-victory-road-confirma-esta-nueva-demo-en-camino/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-07T17:01:29Z"
     }
   ]
 }
