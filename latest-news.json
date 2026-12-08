@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T14:01:31.072661Z",
+  "updatedAt": "2026-12-08T17:01:26.054806Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Cyberpunk 2077: Ultimate Edition se actualiza con estas mejoras a la versión 2.51",
-      "url": "https://www.nintenderos.com/2026/12/cyberpunk-2077-ultimate-edition-se-actualiza-con-estas-mejoras-a-la-version-2-51/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-08T14:01:30Z"
-    },
-    {
-      "title": "Metroid Ravenous desvela sus primeros regalos por reserva en Francia",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-desvela-sus-primeros-regalos-por-reserva-en-francia/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-08T14:01:28Z"
-    },
-    {
-      "title": "¿Por qué la versión casi \"imposible\" Switch 2 de Persona 4 Revival se envía con tres meses de retraso? Debido a \"muchas características de Unreal Engine\", aparentemente",
-      "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-      "source": "Eurogamer",
+      "title": "Critical Role se une a Iggy Pop (sí, de verdad) en este espectacular juego de rol narrativo",
+      "url": "https://www.nintendolife.com/news/2026/12/critical-role-teams-up-with-iggy-pop-yes-really-in-this-rocking-narrative-rpg",
+      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-08T14:01:26Z"
+      "publishedAt": "2026-12-08T17:01:25Z"
+    },
+    {
+      "title": "Reseña: Hela: Of Mice & Magic (Switch 2): un mundo abierto admirable, pero complicado y tedioso",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-08T17:01:23Z"
+    },
+    {
+      "title": "Cyberpunk 2077 se actualiza con el parche 2.51 en todas las plataformas, que implementa 70 nuevos mods, mejoras en Switch 2 y otras muchas novedades",
+      "url": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-se-actualiza-con-parche-2-51-todas-las-plataformas-que-implementa-70-nuevos-mods-mejoras-switch-2-otras-muchas-novedades_7070816_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-08T17:01:21Z"
     }
   ]
 }
