@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-08T17:01:26.054806Z",
+  "updatedAt": "2026-12-08T19:31:20.618843Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Critical Role se une a Iggy Pop (sí, de verdad) en este espectacular juego de rol narrativo",
-      "url": "https://www.nintendolife.com/news/2026/12/critical-role-teams-up-with-iggy-pop-yes-really-in-this-rocking-narrative-rpg",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-08T17:01:25Z"
+      "title": "Onimusha: Way of the Sword es otro éxito de Capcom y ya supera los 2 millones de copias vendidas",
+      "url": "https://vandal.elespanol.com/noticia/2026342007/onimusha-way-of-the-sword-es-otro-exito-de-capcom-y-ya-supera-los-2-millones-de-copias-vendidas/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-08T19:31:19Z"
     },
     {
-      "title": "Reseña: Hela: Of Mice & Magic (Switch 2): un mundo abierto admirable, pero complicado y tedioso",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
-      "source": "Nintendo Life",
+      "title": "Rayman Legends Retold oculta un mensaje tras un código de trucos en el que un desarrollador carga contra la IA",
+      "url": "https://vandal.elespanol.com/noticia/2026342008/rayman-legends-retold-oculta-un-mensaje-tras-un-codigo-de-trucos-en-el-que-un-desarrollador-carga-contra-la-ia/",
+      "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-08T17:01:23Z"
+      "publishedAt": "2026-12-08T19:31:17Z"
     },
     {
-      "title": "Cyberpunk 2077 se actualiza con el parche 2.51 en todas las plataformas, que implementa 70 nuevos mods, mejoras en Switch 2 y otras muchas novedades",
-      "url": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-se-actualiza-con-parche-2-51-todas-las-plataformas-que-implementa-70-nuevos-mods-mejoras-switch-2-otras-muchas-novedades_7070816_0.html",
-      "source": "Hobby Consolas",
-      "category": "Noticia",
-      "publishedAt": "2026-12-08T17:01:21Z"
+      "title": "CD Projekt actualiza Cyberpunk 2077: ¿qué cambios y novedades incluye el parche 2.51?",
+      "url": "https://vandal.elespanol.com/noticia/2026342017/cd-projekt-actualiza-cyberpunk-2077-que-cambios-y-novedades-incluye-el-parche-251/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-08T19:31:13Z"
     }
   ]
 }
