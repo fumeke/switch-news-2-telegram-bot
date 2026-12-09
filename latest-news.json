@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T08:01:21.329709Z",
+  "updatedAt": "2026-12-09T11:01:42.890228Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Onimusha: Way of the Sword es otro éxito de Capcom y ya supera los 2 millones de copias vendidas",
-      "url": "https://vandal.elespanol.com/noticia/2026342007/onimusha-way-of-the-sword-es-otro-exito-de-capcom-y-ya-supera-los-2-millones-de-copias-vendidas/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-08T19:31:19Z"
-    },
-    {
-      "title": "Rayman Legends Retold oculta un mensaje tras un código de trucos en el que un desarrollador carga contra la IA",
-      "url": "https://vandal.elespanol.com/noticia/2026342008/rayman-legends-retold-oculta-un-mensaje-tras-un-codigo-de-trucos-en-el-que-un-desarrollador-carga-contra-la-ia/",
+      "title": "Atlus explica el motivo por el que Persona 4 Revival llegará más tarde a Switch 2 que en el resto de plataformas",
+      "url": "https://vandal.elespanol.com/noticia/2026342019/atlus-explica-el-motivo-por-el-que-persona-4-revival-llegara-mas-tarde-a-switch-2-que-en-el-resto-de-plataformas/",
       "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-08T19:31:17Z"
+      "publishedAt": "2026-12-09T11:01:41Z"
     },
     {
-      "title": "CD Projekt actualiza Cyberpunk 2077: ¿qué cambios y novedades incluye el parche 2.51?",
-      "url": "https://vandal.elespanol.com/noticia/2026342017/cd-projekt-actualiza-cyberpunk-2077-que-cambios-y-novedades-incluye-el-parche-251/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-08T19:31:13Z"
+      "title": "Informe arroja luz sobre el escalador 'NDSR' de Nintendo para Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-09T11:01:39Z"
+    },
+    {
+      "title": "Análisis muestra que Nintendo Switch 2 parece contar con NDSR, una tecnología propia de reconstrucción de imágenes",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/analisis-muestra-que-nintendo-switch-2-parece-contar-con-ndsr-una-tecnologia-propia-de-reconstruccion-de-imagenes/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-09T11:01:37Z"
     }
   ]
 }
