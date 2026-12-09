@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T11:01:42.890228Z",
+  "updatedAt": "2026-12-09T14:01:25.633824Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "La actualización Cyberpunk 2077 mejora el rendimiento de Switch 2, aquí están las notas completas del parche",
+      "url": "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-09T14:01:24Z"
+    },
+    {
+      "title": "La primera actualización de contenido gratuita de Warhammer Survivors ya está disponible, aquí están todos los detalles",
+      "url": "https://www.nintendolife.com/news/2026/12/warhammer-survivors-first-free-content-update-is-now-live-here-are-all-the-details",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-09T14:01:21Z"
+    },
     {
       "title": "Atlus explica el motivo por el que Persona 4 Revival llegará más tarde a Switch 2 que en el resto de plataformas",
       "url": "https://vandal.elespanol.com/noticia/2026342019/atlus-explica-el-motivo-por-el-que-persona-4-revival-llegara-mas-tarde-a-switch-2-que-en-el-resto-de-plataformas/",
       "source": "Vandal",
       "category": "Noticia",
       "publishedAt": "2026-12-09T11:01:41Z"
-    },
-    {
-      "title": "Informe arroja luz sobre el escalador 'NDSR' de Nintendo para Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-09T11:01:39Z"
-    },
-    {
-      "title": "Análisis muestra que Nintendo Switch 2 parece contar con NDSR, una tecnología propia de reconstrucción de imágenes",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/analisis-muestra-que-nintendo-switch-2-parece-contar-con-ndsr-una-tecnologia-propia-de-reconstruccion-de-imagenes/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-09T11:01:37Z"
     }
   ]
 }
