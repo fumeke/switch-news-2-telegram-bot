@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T19:31:11.850646Z",
+  "updatedAt": "2026-12-09T20:01:13.402183Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "PEAK ya tiene edición en formato físico para PS5 y Meridiem aprovecha para lanzar un dardo a Rockstar y GTA 6",
+      "url": "https://vandal.elespanol.com/noticia/2026343031/peak-ya-tiene-edicion-en-formato-fisico-para-ps5-y-meridiem-aprovecha-para-lanzar-un-dardo-a-rockstar-y-gta-6/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-09T20:01:10Z"
+    },
+    {
+      "title": "El estudio de Star Fox ya está trabajando en tres nuevos proyectos todavía sin anunciar",
+      "url": "https://vandal.elespanol.com/noticia/2026343032/el-estudio-de-star-fox-ya-esta-trabajando-en-tres-nuevos-proyectos-todavia-sin-anunciar/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-09T20:01:09Z"
+    },
     {
       "title": "Nintendo actualiza Pokémon Pokopia: ¿Qué novedades y mejoras incluye el nuevo parche 3.0.0?",
       "url": "https://vandal.elespanol.com/noticia/2026343002/nintendo-actualiza-pokemon-pokopia-que-novedades-y-mejoras-incluye-el-nuevo-parche-300/",
       "source": "Vandal",
       "category": "Noticia",
       "publishedAt": "2026-12-09T19:31:10Z"
-    },
-    {
-      "title": "Twin Peaks confirma su propio videojuego oficial para Nintendo Switch 2",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/twin-peaks-confirma-su-propio-videojuego-para-nintendo-switch-2/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-09T19:31:07Z"
-    },
-    {
-      "title": "Se ha anunciado un juego oficial de Twin Peaks para Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-09T19:31:05Z"
     }
   ]
 }
