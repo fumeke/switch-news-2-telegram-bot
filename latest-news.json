@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-10T14:01:48.291559Z",
+  "updatedAt": "2026-12-10T17:01:39.608230Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Se informa que Star Fox Switch 2 Studio está trabajando en \"al menos tres juegos no anunciados\"",
-      "url": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
+      "title": "El lanzamiento de Duskbloods Switch 2 ha sido calificado en Brasil",
+      "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
       "source": "Nintendo Life",
-      "category": "Rumor",
-      "publishedAt": "2026-12-10T14:01:47Z"
-    },
-    {
-      "title": "Descarga YA la actualización 23.6.0 de Nintendo Switch 2 y 1. ¿Valoras la estabilidad?",
-      "url": "https://www.nextn.es/2026/12/descarga-actualizacion-23-6-0-nintendo-switch-2-y-1-estabilidad/",
-      "source": "NextN",
-      "category": "Noticia",
-      "publishedAt": "2026-12-10T14:01:45Z"
-    },
-    {
-      "title": "Anunciado Salt and Sacrilege, la tercera entrega de una de las sagas pioneras de los soulslike en 2D",
-      "url": "https://vandal.elespanol.com/noticia/2026344001/anunciado-salt-and-sacrilege-la-tercera-entrega-de-una-de-las-sagas-pioneras-de-los-soulslike-en-2d/",
-      "source": "Vandal",
       "category": "Confirmado",
-      "publishedAt": "2026-12-10T14:01:43Z"
+      "publishedAt": "2026-12-10T17:01:38Z"
+    },
+    {
+      "title": "La actualización del sistema Nintendo Switch 2 23.6.0 ya está disponible, aquí están las notas completas del parche",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-10T17:01:33Z"
+    },
+    {
+      "title": "Ravenswatch - Edición Nintendo Switch 2 para Nintendo Switch 2 - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGRpckl1Uzg5V3JnQjd0blI0ZVNhd0Z3eEE2eVdydWRSZFF2aFVWc2N1dG1JRXpLQkxZemxJT05fX1AxeVVxbnlFbEZLM1pnRnUyYlpsOWpTUlZIWHlCTlhNX0c3dFM3dWJWa0NxaThBUUx2T192bFp5T2UwLVhHYjZpRzVMMEF3VG1wLUxPWW5MVGlH?oc=5",
+      "source": "Nintendo (oficial)",
+      "category": "Noticia",
+      "publishedAt": "2026-12-10T17:01:31Z"
     }
   ]
 }
