@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-10T11:01:58.910523Z",
+  "updatedAt": "2026-12-10T14:01:48.291559Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Sube el tamaño de descarga estimado de Final Fantasy VII Revelation en Nintendo Switch 2",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/sube-el-tamano-de-descarga-estimado-de-final-fantasy-vii-revelation-en-nintendo-switch-2/",
-      "source": "Nintenderos",
+      "title": "Se informa que Star Fox Switch 2 Studio está trabajando en \"al menos tres juegos no anunciados\"",
+      "url": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
+      "source": "Nintendo Life",
+      "category": "Rumor",
+      "publishedAt": "2026-12-10T14:01:47Z"
+    },
+    {
+      "title": "Descarga YA la actualización 23.6.0 de Nintendo Switch 2 y 1. ¿Valoras la estabilidad?",
+      "url": "https://www.nextn.es/2026/12/descarga-actualizacion-23-6-0-nintendo-switch-2-y-1-estabilidad/",
+      "source": "NextN",
+      "category": "Noticia",
+      "publishedAt": "2026-12-10T14:01:45Z"
+    },
+    {
+      "title": "Anunciado Salt and Sacrilege, la tercera entrega de una de las sagas pioneras de los soulslike en 2D",
+      "url": "https://vandal.elespanol.com/noticia/2026344001/anunciado-salt-and-sacrilege-la-tercera-entrega-de-una-de-las-sagas-pioneras-de-los-soulslike-en-2d/",
+      "source": "Vandal",
       "category": "Confirmado",
-      "publishedAt": "2026-12-10T11:01:57Z"
-    },
-    {
-      "title": "OSAkechan, ilustrador de Zelda en Monolith Soft, deja la compañía por motivos de salud",
-      "url": "https://www.nintenderos.com/2026/12/osakechan-ilustrador-de-zelda-en-monolith-soft-deja-la-compania-por-motivos-de-salud/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-10T11:01:55Z"
-    },
-    {
-      "title": "Los responsables de Star Fox para Nintendo Switch 2 estarían trabajando en estos tres juegos, según un nuevo reporte",
-      "url": "https://www.nintenderos.com/2026/12/los-responsables-de-star-fox-para-nintendo-switch-2-estarian-trabajando-en-estos-tres-juegos-segun-un-nuevo-reporte/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-10T11:01:53Z"
+      "publishedAt": "2026-12-10T14:01:43Z"
     }
   ]
 }
