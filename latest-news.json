@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-10T17:01:39.608230Z",
+  "updatedAt": "2026-12-10T19:31:16.037787Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "El lanzamiento de Duskbloods Switch 2 ha sido calificado en Brasil",
-      "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
-      "source": "Nintendo Life",
+      "title": "El profesor Layton y el Nuevo Mundo a vapor ya es todo un éxito y vende 500.000 copias en 24 horas",
+      "url": "https://vandal.elespanol.com/noticia/2026344032/el-profesor-layton-y-el-nuevo-mundo-a-vapor-ya-es-todo-un-exito-y-vende-500000-copias-en-24-horas/",
+      "source": "Vandal",
       "category": "Confirmado",
-      "publishedAt": "2026-12-10T17:01:38Z"
+      "publishedAt": "2026-12-10T19:31:15Z"
     },
     {
-      "title": "La actualización del sistema Nintendo Switch 2 23.6.0 ya está disponible, aquí están las notas completas del parche",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-10T17:01:33Z"
-    },
-    {
-      "title": "Ravenswatch - Edición Nintendo Switch 2 para Nintendo Switch 2 - Nintendo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGRpckl1Uzg5V3JnQjd0blI0ZVNhd0Z3eEE2eVdydWRSZFF2aFVWc2N1dG1JRXpLQkxZemxJT05fX1AxeVVxbnlFbEZLM1pnRnUyYlpsOWpTUlZIWHlCTlhNX0c3dFM3dWJWa0NxaThBUUx2T192bFp5T2UwLVhHYjZpRzVMMEF3VG1wLUxPWW5MVGlH?oc=5",
-      "source": "Nintendo (oficial)",
+      "title": "Pokémon Pokopia ya tiene disponible su evento navideño de Delibird y esto es todo lo que debes saber",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/pokemon-pokopia-ya-tiene-disponible-su-evento-navideno-de-delibird-y-esto-es-todo-lo-que-debes-saber/",
+      "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-10T17:01:31Z"
+      "publishedAt": "2026-12-10T19:31:12Z"
+    },
+    {
+      "title": "La saga BioShock se renueva al completo y gratis en todas las plataformas con sus Legacy Edition: aquí tienes todas las mejoras",
+      "url": "https://www.vidaextra.com/fps/saga-bioshock-se-renueva-al-completo-gratis-todas-plataformas-sus-legacy-edition-aqui-tienes-todas-mejoras",
+      "source": "VidaExtra",
+      "category": "Noticia",
+      "publishedAt": "2026-12-10T19:31:10Z"
     }
   ]
 }
