@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T19:31:28.671923Z",
+  "updatedAt": "2026-12-11T20:01:45.725403Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Los 26 del 26: Zero Parades, el sucesor de Disco Elysium que no te dejará indiferente",
-      "url": "https://vandal.elespanol.com/noticia/2026345034/los-26-del-26-zero-parades-el-sucesor-de-disco-elysium-que-no-te-dejara-indiferente/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-11T19:31:27Z"
-    },
-    {
-      "title": "¿Podrá tu PC con Final Fantasy VII Revelation? Square Enix confirma sus requisitos oficiales",
-      "url": "https://vandal.elespanol.com/noticia/2026345036/podra-tu-pc-con-final-fantasy-vii-revelation-square-enix-confirma-sus-requisitos-oficiales/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-11T19:31:25Z"
-    },
-    {
-      "title": "Confirmado por FromSoftware y Nintendo: la edición física de The Duskbloods será una tarjeta llave",
-      "url": "https://vandal.elespanol.com/noticia/2026345038/confirmado-por-fromsoftware-y-nintendo-la-edicion-fisica-de-the-duskbloods-sera-una-tarjeta-llave/",
+      "title": "Primer gameplay de Injustice 3, que desvela su pronta fecha de lanzamiento en The Game Awards",
+      "url": "https://vandal.elespanol.com/noticia/2026345024/primer-gameplay-de-injustice-3-que-desvela-su-pronta-fecha-de-lanzamiento-en-the-game-awards/",
       "source": "Vandal",
       "category": "Confirmado",
-      "publishedAt": "2026-12-11T19:31:24Z"
+      "publishedAt": "2026-12-11T20:01:42Z"
+    },
+    {
+      "title": "Ace Attorney vuelve: Capcom recupera su saga con una nueva entrega para consolas y PC",
+      "url": "https://vandal.elespanol.com/noticia/2026345025/ace-attorney-vuelve-capcom-recupera-su-saga-con-una-nueva-entrega-para-consolas-y-pc/",
+      "source": "Vandal",
+      "category": "Rumor",
+      "publishedAt": "2026-12-11T20:01:40Z"
+    },
+    {
+      "title": "Edición de coleccionista de Duskbloods para Nintendo Switch 2 - Sitio oficial de Nintendo para Canadá - Nintendo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHhTVzk5VXBabjh4UEd3ODZUd1RSVmh5Q0dHMFVMSE15dWprdEhHbEFKaFBtTFh6NThhZmdsYXU2c3loMVU5czFYQVN3TUZYeGRsY002NDRxX1dNa0MxMlhQQ0tsZTR0dU05ZUNDTTcxLVR6ZE9Fakp2aUNxRTc4VDF4bDFIOFZ1ODdnTDFkYmQ?oc=5",
+      "source": "Nintendo (oficial)",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-11T20:01:38Z"
     }
   ]
 }
