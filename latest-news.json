@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T17:01:39.931253Z",
+  "updatedAt": "2026-12-11T19:31:28.671923Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Los Simpson Hit & Run recibirán una remasterización de Switch 2 en el verano de 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-11T17:01:38Z"
-    },
-    {
-      "title": "¡Anunciado It Takes Another Two! La secuela de uno de los juegos multijugador cooperativos más excepcionales que llegará en 2028",
-      "url": "https://www.vidaextra.com/aventura-plataformas/anunciado-it-takes-another-two-secuela-uno-juegos-multijugador-cooperativos-excepcionales-que-llegara-2028",
-      "source": "VidaExtra",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-11T17:01:37Z"
-    },
-    {
-      "title": "Spyro: A Realm Beyond ya tiene fecha y confirma el regreso del dragón morado con un juego nuevo 19 años después",
-      "url": "https://www.vidaextra.com/aventura-plataformas/spyro-a-realm-beyond-tiene-fecha-confirma-regreso-dragon-morado-juego-nuevo-19-anos-despues",
-      "source": "VidaExtra",
+      "title": "Los 26 del 26: Zero Parades, el sucesor de Disco Elysium que no te dejará indiferente",
+      "url": "https://vandal.elespanol.com/noticia/2026345034/los-26-del-26-zero-parades-el-sucesor-de-disco-elysium-que-no-te-dejara-indiferente/",
+      "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-11T17:01:35Z"
+      "publishedAt": "2026-12-11T19:31:27Z"
+    },
+    {
+      "title": "¿Podrá tu PC con Final Fantasy VII Revelation? Square Enix confirma sus requisitos oficiales",
+      "url": "https://vandal.elespanol.com/noticia/2026345036/podra-tu-pc-con-final-fantasy-vii-revelation-square-enix-confirma-sus-requisitos-oficiales/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-11T19:31:25Z"
+    },
+    {
+      "title": "Confirmado por FromSoftware y Nintendo: la edición física de The Duskbloods será una tarjeta llave",
+      "url": "https://vandal.elespanol.com/noticia/2026345038/confirmado-por-fromsoftware-y-nintendo-la-edicion-fisica-de-the-duskbloods-sera-una-tarjeta-llave/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-11T19:31:24Z"
     }
   ]
 }
