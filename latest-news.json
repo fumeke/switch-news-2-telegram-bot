@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T08:01:08.954263Z",
+  "updatedAt": "2026-12-11T11:02:01.216442Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Minecraft recibe este DLC de Shrek",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/minecraft-recibe-este-dlc-de-shrek/",
+      "title": "Resumen de The Game Awards 2026 con todo lo anunciado: The Witcher 4, BioShock Memento Mori y KOTOR Remake",
+      "url": "https://www.vidaextra.com/industria/resumen-the-game-awards-2026-todo-anunciado-the-witcher-4-bioshock-memento-mori-kotor-remake",
+      "source": "VidaExtra",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-11T11:02:00Z"
+    },
+    {
+      "title": "Se muestra al protagonista de Persona 6 en este nuevo vídeo del 30º aniversario",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/se-muestra-al-protagonista-de-persona-6-en-este-nuevo-video-del-30o-aniversario/",
       "source": "Nintenderos",
       "category": "Confirmado",
-      "publishedAt": "2026-12-10T20:01:15Z"
+      "publishedAt": "2026-12-11T11:01:58Z"
     },
     {
-      "title": "BioShock: The Collection se actualiza con mejoras gráficas, compatibilidad con 60 FPS en Nintendo Switch 2 y más",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/bioshock-the-collection-se-actualiza-con-mejoras-graficas-compatibilidad-con-60-fps-en-nintendo-switch-2-y-mas/",
+      "title": "Injustice 3 llegará el 27 de abril de 2027 a Nintendo Switch 2",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/injustice-3-llegara-el-27-de-abril-de-2027-a-nintendo-switch-2/",
       "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-10T20:01:13Z"
-    },
-    {
-      "title": "GTA 6 se desploma en Japón y Dragon Quest Monsters: El Reino Marchito se convierte en el nuevo rey de las ventas",
-      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-se-desploma-japon-dragon-quest-monsters-reino-marchito-se-convierte-nuevo-rey-las-ventas_7071990_0.html",
-      "source": "Hobby Consolas",
-      "category": "Noticia",
-      "publishedAt": "2026-12-10T20:01:11Z"
+      "category": "Confirmado",
+      "publishedAt": "2026-12-11T11:01:54Z"
     }
   ]
 }
