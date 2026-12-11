@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-11T14:01:38.796795Z",
+  "updatedAt": "2026-12-11T17:01:39.931253Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Spyro: A Realm Beyond despega en Switch 2 en abril de 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+      "title": "Los Simpson Hit & Run recibirán una remasterización de Switch 2 en el verano de 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
       "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-11T17:01:38Z"
+    },
+    {
+      "title": "¡Anunciado It Takes Another Two! La secuela de uno de los juegos multijugador cooperativos más excepcionales que llegará en 2028",
+      "url": "https://www.vidaextra.com/aventura-plataformas/anunciado-it-takes-another-two-secuela-uno-juegos-multijugador-cooperativos-excepcionales-que-llegara-2028",
+      "source": "VidaExtra",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-11T17:01:37Z"
+    },
+    {
+      "title": "Spyro: A Realm Beyond ya tiene fecha y confirma el regreso del dragón morado con un juego nuevo 19 años después",
+      "url": "https://www.vidaextra.com/aventura-plataformas/spyro-a-realm-beyond-tiene-fecha-confirma-regreso-dragon-morado-juego-nuevo-19-anos-despues",
+      "source": "VidaExtra",
       "category": "Noticia",
-      "publishedAt": "2026-12-11T14:01:37Z"
-    },
-    {
-      "title": "Resident Evil Veronica Locks se lanzará en otoño, el DLC Requiem 'Echoes Of Spencer' se lanzará en marzo",
-      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-11T14:01:36Z"
-    },
-    {
-      "title": "Injustice 3 trae batallas de superhéroes de DC a Switch 2 el próximo abril",
-      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-11T14:01:32Z"
+      "publishedAt": "2026-12-11T17:01:35Z"
     }
   ]
 }
