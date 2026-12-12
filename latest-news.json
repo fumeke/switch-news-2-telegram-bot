@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-12T19:31:06.427560Z",
+  "updatedAt": "2026-12-12T20:01:10.663279Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "El Profesor Layton y el Nuevo Mundo a Vapor destrona a Zelda: Ocarina of Time y se convierte en lo más descargado en las eShop de Nintendo Switch 2 y Nintendo Switch (12/12/26)",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/el-profesor-layton-y-el-nuevo-mundo-a-vapor-destrona-a-zelda-ocarina-of-time-y-se-convierte-en-lo-mas-descargado-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-12-12-26/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-12T20:01:07Z"
+    },
     {
       "title": "Ya está disponible Sea of Sorrow, la gran expansión gratuita de Hollow Knight: Silksong: novedades y cómo acceder",
       "url": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/",
@@ -15,13 +22,6 @@
       "source": "Vandal",
       "category": "Confirmado",
       "publishedAt": "2026-12-12T19:31:03Z"
-    },
-    {
-      "title": "Probé varios protectores de pantalla Switch 2 y estos son los mejores",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "source": "The Verge",
-      "category": "Noticia",
-      "publishedAt": "2026-12-12T19:31:01Z"
     }
   ]
 }
