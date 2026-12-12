@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-12T14:01:56.650956Z",
+  "updatedAt": "2026-12-12T17:01:32.122615Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Dead Rising Wreckoning recibe una revelación sorpresa de The Game Awards 2026, que llegará en 2028",
-      "url": "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028",
-      "source": "Eurogamer",
-      "category": "Noticia",
-      "publishedAt": "2026-12-12T14:01:55Z"
-    },
-    {
-      "title": "Funda PowerA Slim para Nintendo Switch 2 - Pokémon: Ditto - Nintendo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDdfb1VIU2JESjFfR043ZjQ2Tk5vVk53cmktNDhhTS1sWkc1aGxqWWRRSjB3M0NYU2pMTFlNcTJINldzQ3JqYThKTXZDbEJSV0tteTd1QmE4S3BoWTJTV1B2dEIzbHVZSmtWVkpZWWpLVU9DeVpPMXNhaVNEM1AyMU05Z3RrakZ0MEdFS1FrQ09OdzJYcUNrVFBxeW1RaGo1MVBqc3d3?oc=5",
-      "source": "Nintendo (oficial)",
-      "category": "Noticia",
-      "publishedAt": "2026-12-12T14:01:51Z"
-    },
-    {
-      "title": "Una nueva forma de jugar Minecraft en Nintendo Switch 2 - Noticias - Sitio oficial de Nintendo - Nintendo",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamE0bmIyWTRua2pRSnp2UTNQS0ZCNnpEMGctckE3YkdkOTluNzVGT2ZPSUR2N2pidHFaMFAyY2wwT05rdUo3Z2Y3d3hDMVNQT2hKRmxBVEFjQWNtYlo0Q0ZKQ1JPd0VwbUlGeDJ0aC1lTG9nc1RDWUp2VlpKVjEzTElfQk9wLUdmQWZtZWlWOA?oc=5",
-      "source": "Nintendo (oficial)",
+      "title": "Spyro: A Realm Beyond enseña gameplay y desvela su fecha de lanzamiento",
+      "url": "https://vandal.elespanol.com/noticia/2026345019/spyro-a-realm-beyond-ensena-gameplay-y-desvela-su-fecha-de-lanzamiento/",
+      "source": "Vandal",
       "category": "Confirmado",
-      "publishedAt": "2026-12-12T14:01:48Z"
+      "publishedAt": "2026-12-12T17:01:31Z"
+    },
+    {
+      "title": "Resident Evil Veronica estrena su tráiler más sangriento con gameplay y anuncia ventana de lanzamiento",
+      "url": "https://vandal.elespanol.com/noticia/2026345021/resident-evil-veronica-estrena-su-trailer-mas-sangriento-con-gameplay-y-anuncia-ventana-de-lanzamiento/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-12T17:01:29Z"
+    },
+    {
+      "title": "Star Wars Knights of the Old Republic Remake estrena su nuevo tráiler en The Game Awards 2026",
+      "url": "https://vandal.elespanol.com/noticia/2026345023/star-wars-knights-of-the-old-republic-remake-estrena-su-nuevo-trailer-en-the-game-awards-2026/",
+      "source": "Vandal",
+      "category": "Rumor",
+      "publishedAt": "2026-12-12T17:01:27Z"
     }
   ]
 }
