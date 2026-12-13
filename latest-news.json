@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-13T08:01:14.312757Z",
+  "updatedAt": "2026-12-13T11:03:32.782679Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Spyro: A Realm Beyond es el lanzamiento de una tarjeta clave de juego para Switch 2, según Activision",
+      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-13T11:03:31Z"
+    },
+    {
+      "title": "Civilization VII es juegazo, y en Switch 2 con modo PC le puedes sacar decenas de horas",
+      "url": "https://www.hobbyconsolas.com/recomendados/civilization-vii-es-juegazo-switch-2-con-modo-pc-le-puedes-sacar-decenas-horas_7072516_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-13T11:03:29Z"
+    },
     {
       "title": "El Profesor Layton y el Nuevo Mundo a Vapor destrona a Zelda: Ocarina of Time y se convierte en lo más descargado en las eShop de Nintendo Switch 2 y Nintendo Switch (12/12/26)",
       "url": "https://www.nintenderos.com/nintendo-switch-2/el-profesor-layton-y-el-nuevo-mundo-a-vapor-destrona-a-zelda-ocarina-of-time-y-se-convierte-en-lo-mas-descargado-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-12-12-26/",
       "source": "Nintenderos",
       "category": "Noticia",
       "publishedAt": "2026-12-12T20:01:07Z"
-    },
-    {
-      "title": "Ya está disponible Sea of Sorrow, la gran expansión gratuita de Hollow Knight: Silksong: novedades y cómo acceder",
-      "url": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-12T19:31:05Z"
-    },
-    {
-      "title": "Los 26 del 26: Mina the Hollower, mucho más que una carta de amor a los Zelda 2D",
-      "url": "https://vandal.elespanol.com/noticia/2026346006/los-26-del-26-mina-the-hollower-mucho-mas-que-una-carta-de-amor-a-los-zelda-2d/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-12T19:31:03Z"
     }
   ]
 }
