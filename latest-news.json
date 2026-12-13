@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-13T17:01:28.461602Z",
+  "updatedAt": "2026-12-13T19:31:14.024932Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "7 juegazos de Nintendo Switch en oferta a precio de derribo que son considerados imprescindibles: todos tienen mínimo un 85 en Metacritic",
+      "url": "https://www.hobbyconsolas.com/videojuegos/7-juegazos-nintendo-switch-oferta-precio-derribo-que-son-considerados-imprescindibles-todos-tienen-minimo-un-85-metacritic_7072716_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-13T19:31:12Z"
+    },
     {
       "title": "Los 26 del 26: Denshattack!, el arcade más loco del año se ha creado en España",
       "url": "https://vandal.elespanol.com/noticia/2026347006/los-26-del-26-denshattack-el-arcade-mas-loco-del-ano-se-ha-creado-en-espana/",
@@ -15,13 +22,6 @@
       "source": "Hobby Consolas",
       "category": "Noticia",
       "publishedAt": "2026-12-13T17:01:25Z"
-    },
-    {
-      "title": "El paquete Switch 2 Sports Resort de Nintendo tiene un descuento de $ 30 para las fiestas",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "source": "The Verge",
-      "category": "Noticia",
-      "publishedAt": "2026-12-13T17:01:23Z"
     }
   ]
 }
