@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-13T14:01:30.949347Z",
+  "updatedAt": "2026-12-13T17:01:28.461602Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Attack on Titan 3 celebra su estreno con este tráiler",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/attack-on-titan-3-celebra-su-estreno-con-este-trailer/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-13T14:01:29Z"
+      "title": "Los 26 del 26: Denshattack!, el arcade más loco del año se ha creado en España",
+      "url": "https://vandal.elespanol.com/noticia/2026347006/los-26-del-26-denshattack-el-arcade-mas-loco-del-ano-se-ha-creado-en-espana/",
+      "source": "Vandal",
+      "category": "Rumor",
+      "publishedAt": "2026-12-13T17:01:27Z"
     },
     {
-      "title": "Tales of the Abyss Reprise confirma nuevos detalles de su desarrollo y enfoque: es más que un simple remake",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/tales-of-the-abyss-reprise-confirma-nuevos-detalles-de-su-desarrollo-y-enfoque-es-mas-que-un-simple-remake/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-13T14:01:28Z"
+      "title": "Activision confirma que Spyro: A Realm Beyond para Nintendo Switch 2 llega en formato Tarjeta Llave",
+      "url": "https://www.hobbyconsolas.com/videojuegos/activision-confirma-que-spyro-realm-beyond-para-nintendo-switch-2-llega-formato-tarjeta-llave_7072767_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-13T17:01:25Z"
     },
     {
-      "title": "Spyro: A Realm Beyond es el lanzamiento de una tarjeta clave de juego para Switch 2, según Activision",
-      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-13T11:03:31Z"
+      "title": "El paquete Switch 2 Sports Resort de Nintendo tiene un descuento de $ 30 para las fiestas",
+      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+      "source": "The Verge",
+      "category": "Noticia",
+      "publishedAt": "2026-12-13T17:01:23Z"
     }
   ]
 }
