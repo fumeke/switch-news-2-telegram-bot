@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T14:01:31.265957Z",
+  "updatedAt": "2026-12-15T17:01:25.277480Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Las especificaciones de Final Fantasy 7 Revelation revelan que el juego necesita \"250 GB o más\" de espacio SSD, 40 GB más que incluso GTA 6",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-      "source": "Eurogamer",
-      "category": "Noticia",
-      "publishedAt": "2026-12-15T14:01:30Z"
-    },
-    {
-      "title": "Reseña: El profesor Layton y el nuevo mundo de Steam (Switch 2): un regreso sólido para el dúo de detectives, a pesar del nivel 5",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
+      "title": "Reseña: Yooka-Laylee y The Impossible Lair (Switch): una deliciosa mezcla de Donkey Kong y Zelda",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch/yooka-laylee-and-the-impossible-lair",
       "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-15T14:01:28Z"
+      "publishedAt": "2026-12-15T17:01:24Z"
     },
     {
-      "title": "Capcom regala atuendos y artículos gratuitos a los jugadores de Onimusha: Way Of The Sword",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
-      "source": "Nintendo Life",
+      "title": "Nintendo Switch Online ya permite quitar los bordes de los juegos clásicos de SNES también",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-online-ya-permite-quitar-los-bordes-de-los-juegos-clasicos-de-snes-tambien/",
+      "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-15T11:01:28Z"
+      "publishedAt": "2026-12-15T17:01:20Z"
+    },
+    {
+      "title": "Anunciado un Nintendo Direct de Metroid Revanous: fecha, horario y todos los detalles para conocer el primer gran juego de Switch 2 en 2027",
+      "url": "https://www.hobbyconsolas.com/videojuegos/anunciado-un-nintendo-direct-metroid-revanous-fecha-horario-todos-los-detalles-para-conocer-primer-gran-juego-switch-2-2027_7073778_0.html",
+      "source": "Hobby Consolas",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-15T17:01:18Z"
     }
   ]
 }
