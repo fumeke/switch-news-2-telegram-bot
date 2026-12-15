@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T11:01:29.850425Z",
+  "updatedAt": "2026-12-15T14:01:31.265957Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Las especificaciones de Final Fantasy 7 Revelation revelan que el juego necesita \"250 GB o más\" de espacio SSD, 40 GB más que incluso GTA 6",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source": "Eurogamer",
+      "category": "Noticia",
+      "publishedAt": "2026-12-15T14:01:30Z"
+    },
+    {
+      "title": "Reseña: El profesor Layton y el nuevo mundo de Steam (Switch 2): un regreso sólido para el dúo de detectives, a pesar del nivel 5",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-15T14:01:28Z"
+    },
     {
       "title": "Capcom regala atuendos y artículos gratuitos a los jugadores de Onimusha: Way Of The Sword",
       "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
       "source": "Nintendo Life",
       "category": "Noticia",
       "publishedAt": "2026-12-15T11:01:28Z"
-    },
-    {
-      "title": "Nintendo Switch Online ha recibido hoy nuevos juegos de SNES – Nintendo Classics gratis para sus usuarios",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-online-ha-recibido-hoy-nuevos-juegos-de-snes-nintendo-classics-gratis-para-sus-usuarios/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-15T11:01:27Z"
-    },
-    {
-      "title": "Metroid Ravenous muestra escenas inéditas en este nuevo spot de Arabia Saudí",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-muestra-escenas-ineditas-en-este-nuevo-spot-de-arabia-saudi/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-15T11:01:23Z"
     }
   ]
 }
