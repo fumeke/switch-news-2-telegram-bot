@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T08:01:06.972823Z",
+  "updatedAt": "2026-12-15T11:01:29.850425Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Hollow Knight Silksong alcanza cifras de récord en Steam gracias a la expansión Sea of Sorrow",
-      "url": "https://vandal.elespanol.com/noticia/2026348012/hollow-knight-silksong-alcanza-cifras-de-record-en-steam-gracias-a-la-expansion-sea-of-sorrow/",
-      "source": "Vandal",
+      "title": "Capcom regala atuendos y artículos gratuitos a los jugadores de Onimusha: Way Of The Sword",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-gifts-onimusha-way-of-the-sword-players-free-outfit-and-items",
+      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-14T20:01:22Z"
+      "publishedAt": "2026-12-15T11:01:28Z"
     },
     {
-      "title": "Es uno de los RPG revelación de 2026 y acaban de rebajarlo: está más barato que nunca en Steam, Switch 2 y PS5",
-      "url": "https://vandal.elespanol.com/noticia/2026348017/es-uno-de-los-rpg-revelacion-de-2026-y-acaban-de-rebajarlo-esta-mas-barato-que-nunca-en-steam-switch-2-y-ps5/",
-      "source": "Vandal",
+      "title": "Nintendo Switch Online ha recibido hoy nuevos juegos de SNES – Nintendo Classics gratis para sus usuarios",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-online-ha-recibido-hoy-nuevos-juegos-de-snes-nintendo-classics-gratis-para-sus-usuarios/",
+      "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-14T20:01:20Z"
+      "publishedAt": "2026-12-15T11:01:27Z"
     },
     {
-      "title": "El combate de Star Wars: Knights of the Old Republic Remake será diferente al del original",
-      "url": "https://vandal.elespanol.com/noticia/2026348019/el-combate-de-star-wars-knights-of-the-old-republic-remake-sera-diferente-al-del-original/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-14T20:01:18Z"
+      "title": "Metroid Ravenous muestra escenas inéditas en este nuevo spot de Arabia Saudí",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-muestra-escenas-ineditas-en-este-nuevo-spot-de-arabia-saudi/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-15T11:01:23Z"
     }
   ]
 }
