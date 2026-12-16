@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-16T14:01:25.426817Z",
+  "updatedAt": "2026-12-16T17:01:15.864998Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Nintendo lleva el remake de Zelda: Ocarina of Time al evento gamer Gamergy 2026 en Madrid con 62 puestos de Nintendo Switch 2",
+      "url": "https://www.nintenderos.com/2026/12/nintendo-lleva-el-remake-de-zelda-ocarina-of-time-al-evento-gamer-gamergy-2026-en-madrid-con-62-puestos-de-nintendo-switch-2/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-16T17:01:14Z"
+    },
+    {
+      "title": "¿Llegará The Witcher 4 a Nintendo Switch 2? CD Projekt no lo descarta: \"Queremos que nuestros juegos lleguen al mayor público posible\"",
+      "url": "https://www.hobbyconsolas.com/videojuegos/llegara-the-witcher-4-nintendo-switch-2-cd-projekt-no-descarta-queremos-que-nuestros-juegos-lleguen-mayor-publico-posible_7074323_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-16T17:01:13Z"
+    },
     {
       "title": "Commandos: Origins - Edición Deluxe para Nintendo Switch 2 - Nintendo",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZTRxaUF1VC0zcVUwd1FCNkFscm5WZ29tdHBiMnIwRVdRdWZZWnNlcUhmN0U0SU00ZGVicnU4bWxYY3o4U2ZnMzFEaUlWOTV5cEZFdWRTQjA1SGNJbjctUE9PX1hHWTVGTGFjcVM5V2VhOFV2STdJVDNSNlJjbWNxSEgwUmh2RVhMQnRXek53?oc=5",
       "source": "Nintendo (oficial)",
       "category": "Noticia",
       "publishedAt": "2026-12-16T14:01:24Z"
-    },
-    {
-      "title": "¿The Witcher 4 en Switch 2? Esto es lo que dice CD Projekt sobre su esperadísimo RPG en la consola de Nintendo",
-      "url": "https://vandal.elespanol.com/noticia/2026350005/the-witcher-4-en-switch-2-esto-es-lo-que-dice-cd-projekt-sobre-su-esperadisimo-rpg-en-la-consola-de-nintendo/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-16T14:01:22Z"
-    },
-    {
-      "title": "Pragmata alcanza un nuevo hito y confirma que supera los 3 millones de copias vendidas",
-      "url": "https://vandal.elespanol.com/noticia/2026350008/pragmata-alcanza-un-nuevo-hito-y-confirma-que-supera-los-3-millones-de-copias-vendidas/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-16T14:01:20Z"
     }
   ]
 }
