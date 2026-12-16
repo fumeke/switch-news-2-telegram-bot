@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-16T08:01:11.686111Z",
+  "updatedAt": "2026-12-16T11:01:52.104734Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Tres nuevos clásicos de SNES llegan al catálogo de Switch Online, incluyendo el primer Umihara Kawase",
-      "url": "https://vandal.elespanol.com/noticia/2026349003/tres-nuevos-clasicos-de-snes-llegan-al-catalogo-de-nintendo-switch-online-incluyendo-el-primer-umihara-kawase/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-15T20:01:31Z"
+      "title": "La actualización de Warframe Switch 2 agrega modo de 40 Hz y compatibilidad con VRR acoplado",
+      "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-16T11:01:50Z"
     },
     {
-      "title": "Nintendo actualiza sus normas sobre publicación en la eShop para luchar contra el shovelware y los juegos clónicos",
-      "url": "https://vandal.elespanol.com/noticia/2026349008/nintendo-actualiza-sus-normas-sobre-publicacion-en-la-eshop-para-luchar-contra-el-shovelware-y-los-juegos-clonicos/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-15T20:01:29Z"
+      "title": "Fire Emblem: Fortune's Weave (versión 1.2.0) ya disponible, aquí están las notas completas del parche",
+      "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-16T11:01:45Z"
     },
     {
-      "title": "Nintendo anuncia un Direct centrado en Metroid Ravenous y confirma su fecha y hora",
-      "url": "https://vandal.elespanol.com/noticia/2026349014/nintendo-anuncia-un-direct-centrado-en-metroid-ravenous-y-confirma-su-fecha-y-hora/",
-      "source": "Vandal",
-      "category": "Rumor",
-      "publishedAt": "2026-12-15T20:01:27Z"
+      "title": "Pragmata supera los 3 millones de copias vendidas y lo celebra con esta ilustración",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/pragmata-supera-los-3-millones-de-copias-vendidas-y-lo-celebra-con-esta-ilustracion/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-16T11:01:40Z"
     }
   ]
 }
