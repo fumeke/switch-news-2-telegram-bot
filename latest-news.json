@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-17T11:01:44.406986Z",
+  "updatedAt": "2026-12-17T14:01:33.886684Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "ReVamp, del estudio español de Moonlighter, tendrá ediciones físicas con todo el juego en el cartucho o disco",
-      "url": "https://vandal.elespanol.com/noticia/2026350021/revamp-del-estudio-espanol-de-moonlighter-tendra-ediciones-fisicas-con-todo-el-juego-en-el-cartucho-o-disco/",
-      "source": "Vandal",
-      "category": "Rumor",
-      "publishedAt": "2026-12-17T11:01:43Z"
-    },
-    {
-      "title": "Pikmin 4 se ha actualizado a la versión 2.0.1, aquí están las notas completas del parche",
-      "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-17T11:01:41Z"
-    },
-    {
-      "title": "Lanzada por sorpresa versión de Nintendo Switch 2 de RollerCoaster Tycoon 3: Complete Edition y más juegos concretan sus debuts",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/lanzada-por-sorpresa-version-de-nintendo-switch-2-de-rollercoaster-tycoon-3-complete-edition-y-mas-juegos-concretan-sus-debuts/",
+      "title": "Falcom anuncia The Legend of Heroes: Trails beyond the Horizon II y confirma los remakes de Trails in the Sky the 3rd y Trails from Zero",
+      "url": "https://www.nintenderos.com/2026/12/falcom-anuncia-the-legend-of-heroes-trails-beyond-the-horizon-ii-y-confirma-los-remakes-de-trails-in-the-sky-the-3rd-y-trails-from-zero/",
       "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-17T11:01:39Z"
+      "publishedAt": "2026-12-17T14:01:32Z"
+    },
+    {
+      "title": "ReVamp te permite gobernar como Drácula en Switch 2, lanzamiento físico completo confirmado",
+      "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-17T14:01:30Z"
+    },
+    {
+      "title": "Cómo diferenciar la Nintendo Switch 2 con batería extraíble del modelo antiguo esta Navidad: guía rápida antes de comprar",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/como-diferenciar-la-nintendo-switch-2-con-bateria-extraible-del-modelo-antiguo-esta-navidad-guia-rapida-antes-de-comprar/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-17T14:01:28Z"
     }
   ]
 }
