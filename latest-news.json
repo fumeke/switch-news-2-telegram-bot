@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T17:01:59.976391Z",
+  "updatedAt": "2026-12-18T19:31:32.541245Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Edición Cuevas de Qud Nintendo Switch 2 para Nintendo Switch 2 - Nintendo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWklaN201ZGNUeXR2RnptTzFsM0dmZ05KaWV1MGFFYnd5OFIxSTZ0QUFKcy13Z05KeHZLcExqa0RNbFk0Q3B6SkRZUzFkdHlENTJSMFhhaHowdWo0cjdrUTJxV3dCZUxUbWJCT2dkMGo5eXFFVXRNakpsYktFc1ZYUHBYalMydHQwZUtac0lKQmdreTdwaWc?oc=5",
-      "source": "Nintendo (oficial)",
-      "category": "Noticia",
-      "publishedAt": "2026-12-18T17:01:58Z"
-    },
-    {
-      "title": "Anunciada la secuela de 007 First Light",
-      "url": "https://www.nintenderos.com/2026/12/anunciada-la-secuela-de-007-first-light/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-18T17:01:56Z"
-    },
-    {
-      "title": "Nintendo patenta una nueva tecnología de IA que podría reducir el uso de las game key card en Switch 2",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-patenta-una-nueva-tecnologia-de-ia-que-podria-reducir-el-uso-de-las-game-key-card-en-switch-2/",
-      "source": "Nintenderos",
+      "title": "Dispatch tendrá edición sin censura en Switch un año después de su lanzamiento",
+      "url": "https://vandal.elespanol.com/noticia/2026352017/dispatch-tendra-edicion-sin-censura-en-switch-un-ano-despues-de-su-lanzamiento/",
+      "source": "Vandal",
       "category": "Rumor",
-      "publishedAt": "2026-12-18T17:01:54Z"
+      "publishedAt": "2026-12-18T19:31:31Z"
+    },
+    {
+      "title": "Lords of the Fallen 2 ofrece un combate más brutal y su nuevo gameplay lo demuestra",
+      "url": "https://vandal.elespanol.com/noticia/2026352018/lords-of-the-fallen-2-ofrece-un-combate-mas-brutal-y-su-nuevo-gameplay-lo-demuestra/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-18T19:31:29Z"
+    },
+    {
+      "title": "Una patente de Nintendo aborda el problema de Switch 2 con el almacenamiento mediante IA",
+      "url": "https://vandal.elespanol.com/noticia/2026352022/una-patente-de-nintendo-aborda-el-problema-de-switch-2-con-el-almacenamiento-mediante-ia/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-18T19:31:27Z"
     }
   ]
 }
