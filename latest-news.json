@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-18T19:31:32.541245Z",
+  "updatedAt": "2026-12-18T20:01:37.279368Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "10 juegos cooperativos de 2026 para estas navidades en Switch 2",
+      "url": "https://www.nintenderos.com/2026/12/10-juegos-cooperativos-de-2026-para-estas-navidades-en-switch-2/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-18T20:01:34Z"
+    },
     {
       "title": "Dispatch tendrá edición sin censura en Switch un año después de su lanzamiento",
       "url": "https://vandal.elespanol.com/noticia/2026352017/dispatch-tendra-edicion-sin-censura-en-switch-un-ano-despues-de-su-lanzamiento/",
@@ -15,13 +22,6 @@
       "source": "Vandal",
       "category": "Confirmado",
       "publishedAt": "2026-12-18T19:31:29Z"
-    },
-    {
-      "title": "Una patente de Nintendo aborda el problema de Switch 2 con el almacenamiento mediante IA",
-      "url": "https://vandal.elespanol.com/noticia/2026352022/una-patente-de-nintendo-aborda-el-problema-de-switch-2-con-el-almacenamiento-mediante-ia/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-18T19:31:27Z"
     }
   ]
 }
