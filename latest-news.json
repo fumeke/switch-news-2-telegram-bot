@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-18T11:01:34.578296Z",
+  "updatedAt": "2026-12-18T14:01:20.150255Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "He probado muchos controladores Switch 2 y estos son los mejores",
-      "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-      "source": "The Verge",
-      "category": "Noticia",
-      "publishedAt": "2026-12-18T11:01:33Z"
+      "title": "Persona 3 Reload supera los 4 millones de copias y suma su último millón en menos de seis meses",
+      "url": "https://vandal.elespanol.com/noticia/2026352004/persona-3-reload-supera-los-4-millones-de-copias-y-suma-su-ultimo-millon-en-menos-de-seis-meses/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-18T14:01:19Z"
     },
     {
-      "title": "Los mejores juegos de Nintendo Switch 2 por género (2026)",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/los-mejores-juegos-de-nintendo-switch-2-por-genero-para-2025/",
+      "title": "Queen's Domain supera el medio millón de copias vendidas: todavía puedes conseguirlo a precio rebajado",
+      "url": "https://vandal.elespanol.com/noticia/2026352007/queens-domain-supera-el-medio-millon-de-copias-vendidas-todavia-puedes-conseguirlo-a-precio-rebajado/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-18T14:01:17Z"
+    },
+    {
+      "title": "Pokémon Pokopia reparte tres nuevos lotes de regalos gratis por tiempo limitado",
+      "url": "https://www.nintenderos.com/2026/12/pokemon-pokopia-reparte-tres-nuevos-lotes-de-regalos-gratis-por-tiempo-limitado/",
       "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-18T11:01:31Z"
-    },
-    {
-      "title": "Paquete de actualización Edición Cuevas de Qud Nintendo Switch 2 para Nintendo Switch 2 - Nintendo",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdG1EQWJPNXdSSXo3b09fOTJhZ05nMl81TUxTWmFHMWRHZmR0Y2s4SnR5ZC1zbXB4b0tWV3YyZ0dKTWQyUWs4dTJpUXBVWDRiSmNGYXZqdVhMMTRTcno1LWVaWVlySWNsWGlzM3hHWG1jWGtnRlNJNWtDT2o5SEowV05WMW9vQVdRaU5mRG1ZcGppbTg4b3ZtdXBOdlhqZ1pDREstaUhrWQ?oc=5",
-      "source": "Nintendo (oficial)",
-      "category": "Noticia",
-      "publishedAt": "2026-12-18T11:01:29Z"
+      "publishedAt": "2026-12-18T14:01:14Z"
     }
   ]
 }
