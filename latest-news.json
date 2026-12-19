@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-19T14:01:21.745554Z",
+  "updatedAt": "2026-12-19T17:01:21.478862Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "IO Interactive descartó usar IA generativa en 007 First Light, pero estudian su utilización en el futuro",
-      "url": "https://vandal.elespanol.com/noticia/2026352037/io-interactive-descarto-usar-ia-generativa-en-007-first-light-pero-estudian-su-utilizacion-en-el-futuro/",
+      "title": "Clutch, del director de Forza Horizon 5, no funcionará a 60 FPS en XBOX Series S",
+      "url": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/",
       "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-19T14:01:20Z"
-    },
-    {
-      "title": "Guía: los mejores juegos de fiesta de Nintendo Switch 1 y 2",
-      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
-      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-19T14:01:18Z"
+      "publishedAt": "2026-12-19T17:01:20Z"
     },
     {
-      "title": "Call of Duty: Modern Warfare 4 ya se puede probar gratis en Nintendo Switch 2: fechas, requisitos y todo lo que incluye",
-      "url": "https://www.nintenderos.com/2026/12/call-of-duty-modern-warfare-4-ya-se-puede-probar-gratis-en-nintendo-switch-2-fechas-requisitos-y-todo-lo-que-incluye/",
+      "title": "RuneScape: Actualización de rendimiento de Dragonwilds Switch 2 en camino",
+      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-19T17:01:18Z"
+    },
+    {
+      "title": "Game & Watch: el origen portátil de Nintendo que cambió la forma de jugar",
+      "url": "https://www.nintenderos.com/2026/12/game-watch-el-origen-portatil-de-nintendo-que-cambio-la-forma-de-jugar/",
       "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-19T11:01:23Z"
+      "publishedAt": "2026-12-19T17:01:16Z"
     }
   ]
 }
