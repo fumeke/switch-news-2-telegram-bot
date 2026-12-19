@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-19T19:31:23.419066Z",
+  "updatedAt": "2026-12-19T20:01:14.573206Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "CD Projekt RED explica cómo Red Dead Redemption 2 y GTA 6 influyen en el desarrollo de The Witcher 4",
+      "url": "https://www.nintenderos.com/2026/12/cd-projekt-red-explica-como-red-dead-redemption-2-y-gta-6-influyen-en-el-desarrollo-de-the-witcher-4/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-19T20:01:11Z"
+    },
     {
       "title": "Nintendo repasa todos los juegos de Zelda en Switch 2 con este nuevo vídeo",
       "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-repasa-todos-los-juegos-de-zelda-en-switch-2-con-este-nuevo-video/",
@@ -15,13 +22,6 @@
       "source": "Nintenderos",
       "category": "Noticia",
       "publishedAt": "2026-12-19T19:31:20Z"
-    },
-    {
-      "title": "El productor de Pragmata habla sobre cómo sería una posible secuela y espera no tener que esperar otros seis años",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/el-productor-de-pragmata-habla-sobre-como-seria-una-posible-secuela-y-espera-no-tener-que-esperar-otros-seis-anos/",
-      "source": "Nintenderos",
-      "category": "Rumor",
-      "publishedAt": "2026-12-19T19:31:18Z"
     }
   ]
 }
