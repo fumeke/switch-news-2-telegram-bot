@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-19T17:01:21.478862Z",
+  "updatedAt": "2026-12-19T19:31:23.419066Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Clutch, del director de Forza Horizon 5, no funcionará a 60 FPS en XBOX Series S",
-      "url": "https://vandal.elespanol.com/noticia/2026353011/clutch-del-director-de-forza-horizon-5-no-funcionara-a-60-fps-en-xbox-series-s/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-19T17:01:20Z"
-    },
-    {
-      "title": "RuneScape: Actualización de rendimiento de Dragonwilds Switch 2 en camino",
-      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-19T17:01:18Z"
-    },
-    {
-      "title": "Game & Watch: el origen portátil de Nintendo que cambió la forma de jugar",
-      "url": "https://www.nintenderos.com/2026/12/game-watch-el-origen-portatil-de-nintendo-que-cambio-la-forma-de-jugar/",
+      "title": "Nintendo repasa todos los juegos de Zelda en Switch 2 con este nuevo vídeo",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-repasa-todos-los-juegos-de-zelda-en-switch-2-con-este-nuevo-video/",
       "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-19T17:01:16Z"
+      "publishedAt": "2026-12-19T19:31:22Z"
+    },
+    {
+      "title": "Panda y Aoi Todo protagonizan este nuevo tráiler de Jujutsu Kaisen Rumble: Survivaton",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/panda-y-aoi-todo-protagonizan-este-nuevo-trailer-de-jujutsu-kaisen-rumble-survivaton/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-19T19:31:20Z"
+    },
+    {
+      "title": "El productor de Pragmata habla sobre cómo sería una posible secuela y espera no tener que esperar otros seis años",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/el-productor-de-pragmata-habla-sobre-como-seria-una-posible-secuela-y-espera-no-tener-que-esperar-otros-seis-anos/",
+      "source": "Nintenderos",
+      "category": "Rumor",
+      "publishedAt": "2026-12-19T19:31:18Z"
     }
   ]
 }
