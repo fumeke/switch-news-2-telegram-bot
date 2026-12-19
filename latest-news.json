@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-19T08:01:28.827642Z",
+  "updatedAt": "2026-12-19T11:01:24.391871Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Call of Duty: Modern Warfare 4 ya se puede probar gratis en Nintendo Switch 2: fechas, requisitos y todo lo que incluye",
+      "url": "https://www.nintenderos.com/2026/12/call-of-duty-modern-warfare-4-ya-se-puede-probar-gratis-en-nintendo-switch-2-fechas-requisitos-y-todo-lo-que-incluye/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-19T11:01:23Z"
+    },
     {
       "title": "10 juegos cooperativos de 2026 para estas navidades en Switch 2",
       "url": "https://www.nintenderos.com/2026/12/10-juegos-cooperativos-de-2026-para-estas-navidades-en-switch-2/",
@@ -15,13 +22,6 @@
       "source": "Vandal",
       "category": "Rumor",
       "publishedAt": "2026-12-18T19:31:31Z"
-    },
-    {
-      "title": "Lords of the Fallen 2 ofrece un combate más brutal y su nuevo gameplay lo demuestra",
-      "url": "https://vandal.elespanol.com/noticia/2026352018/lords-of-the-fallen-2-ofrece-un-combate-mas-brutal-y-su-nuevo-gameplay-lo-demuestra/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-18T19:31:29Z"
     }
   ]
 }
