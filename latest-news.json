@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-19T11:01:24.391871Z",
+  "updatedAt": "2026-12-19T14:01:21.745554Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "IO Interactive descartó usar IA generativa en 007 First Light, pero estudian su utilización en el futuro",
+      "url": "https://vandal.elespanol.com/noticia/2026352037/io-interactive-descarto-usar-ia-generativa-en-007-first-light-pero-estudian-su-utilizacion-en-el-futuro/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-19T14:01:20Z"
+    },
+    {
+      "title": "Guía: los mejores juegos de fiesta de Nintendo Switch 1 y 2",
+      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-19T14:01:18Z"
+    },
     {
       "title": "Call of Duty: Modern Warfare 4 ya se puede probar gratis en Nintendo Switch 2: fechas, requisitos y todo lo que incluye",
       "url": "https://www.nintenderos.com/2026/12/call-of-duty-modern-warfare-4-ya-se-puede-probar-gratis-en-nintendo-switch-2-fechas-requisitos-y-todo-lo-que-incluye/",
       "source": "Nintenderos",
       "category": "Noticia",
       "publishedAt": "2026-12-19T11:01:23Z"
-    },
-    {
-      "title": "10 juegos cooperativos de 2026 para estas navidades en Switch 2",
-      "url": "https://www.nintenderos.com/2026/12/10-juegos-cooperativos-de-2026-para-estas-navidades-en-switch-2/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-18T20:01:34Z"
-    },
-    {
-      "title": "Dispatch tendrá edición sin censura en Switch un año después de su lanzamiento",
-      "url": "https://vandal.elespanol.com/noticia/2026352017/dispatch-tendra-edicion-sin-censura-en-switch-un-ano-despues-de-su-lanzamiento/",
-      "source": "Vandal",
-      "category": "Rumor",
-      "publishedAt": "2026-12-18T19:31:31Z"
     }
   ]
 }
