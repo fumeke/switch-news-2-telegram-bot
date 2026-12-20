@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-20T14:01:23.983561Z",
+  "updatedAt": "2026-12-20T17:01:30.527215Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Juegos rebajados a menos de 20€ actualmente que arrasan en las eShop de Nintendo Switch 2 y Nintendo Switch: Spyro Reignited Trilogy, Street Fighter 6, Stray y más",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/juegos-rebajados-a-menos-de-20e-actualmente-que-arrasan-en-las-eshop-de-nintendo-switch-2-y-nintendo-switch-spyro-reignited-trilogy-street-fighter-6-stray-y-mas/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-20T17:01:29Z"
+    },
+    {
+      "title": "Opinión: 2026 me convenció: los ciclos diurnos y nocturnos en tiempo real pueden hacerlo",
+      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-20T17:01:27Z"
+    },
     {
       "title": "Datamine parece haber filtrado detalles del DLC de Resident Evil Requiem",
       "url": "https://www.nintenderos.com/nintendo-switch-2/datamine-parece-haber-filtrado-detalles-del-dlc-de-resident-evil-requiem/",
       "source": "Nintenderos",
       "category": "Rumor",
       "publishedAt": "2026-12-20T14:01:22Z"
-    },
-    {
-      "title": "Los juegos de Blasphemous y muchos más caen de precio con esta nueva promo de Team17 en la eShop de Nintendo Switch 2 y Nintendo Switch",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/los-juegos-de-blasphemous-y-muchos-mas-caen-de-precio-con-esta-nueva-promo-de-team17-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-20T14:01:21Z"
-    },
-    {
-      "title": "Avatar Legends: The Fighting Game confirma novedades de su actualización 5.0 con Tagah y más",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/avatar-legends-the-fighting-game-confirma-novedades-de-su-actualizacion-5-0-con-tagah-y-mas/",
-      "source": "Nintenderos",
-      "category": "Rumor",
-      "publishedAt": "2026-12-20T14:01:19Z"
     }
   ]
 }
