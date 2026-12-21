@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-21T19:33:33.273026Z",
+  "updatedAt": "2026-12-21T20:01:28.322145Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Uno de los mejores juegos de 2025 podría llegar a Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
-      "source": "Nintendo Life",
+      "title": "Un exdesarrollador de Nintendo lamenta el cambio de filosofía en el diseño de los juegos de la compañía",
+      "url": "https://vandal.elespanol.com/noticia/2026355020/un-exdesarrollador-de-nintendo-lamenta-el-cambio-de-filosofia-en-el-diseno-de-los-juegos-de-la-compania/",
+      "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-21T17:01:30Z"
+      "publishedAt": "2026-12-21T20:01:25Z"
     },
     {
-      "title": "Xenoblade Chronicles 2 aumenta cinco veces las posibilidades de conseguir al Blade más raro en su Nintendo Switch 2 Edition",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/xenoblade-chronicles-2-aumenta-cinco-veces-las-posibilidades-de-conseguir-al-blade-mas-raro-en-su-nintendo-switch-2-edition/",
+      "title": "El remake de Romancing SaGa 3 muestra sus espectaculares batallas multitudinarias y seis nuevos compañeros",
+      "url": "https://vandal.elespanol.com/noticia/2026355033/el-remake-de-romancing-saga-3-muestra-sus-espectaculares-batallas-multitudinarias-y-seis-nuevos-companeros/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-21T20:01:24Z"
+    },
+    {
+      "title": "Nintendo rebaja juegos de gran éxito con esta nueva promo en la eShop de Nintendo Switch 2 y Nintendo Switch de América",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-rebaja-juegos-de-gran-exito-con-esta-nueva-promo-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch-de-america/",
       "source": "Nintenderos",
       "category": "Confirmado",
-      "publishedAt": "2026-12-21T17:01:28Z"
-    },
-    {
-      "title": "Divinity: Original Sin 2 se actualiza con multijugador entre Nintendo Switch y Nintendo Switch 2",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/divinity-original-sin-2-se-actualiza-con-multijugador-entre-nintendo-switch-y-nintendo-switch-2/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-21T17:01:24Z"
+      "publishedAt": "2026-12-21T20:01:22Z"
     }
   ]
 }
