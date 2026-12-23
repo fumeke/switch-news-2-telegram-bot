@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-23T11:01:40.787720Z",
+  "updatedAt": "2026-12-23T14:01:18.420686Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "2026 ha sido un gran año para los videojuegos: un estudio detalla que el mercado ha crecido un 7,6%, con GTA 6 y Switch 2 como el juego y consola más vendidos",
+      "url": "https://www.hobbyconsolas.com/videojuegos/2026-ha-sido-un-gran-ano-para-los-videojuegos-un-estudio-detalla-que-mercado-ha-crecido-un-7-6-con-gta-6-switch-2-como-juego-consola-mas-vendidos_7077090_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-23T14:01:17Z"
+    },
+    {
+      "title": "Holy Horror Mansion pospone su presentación especial hasta 2027",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/holy-horror-mansion-pospone-su-presentacion-especial-hasta-2027/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-23T14:01:15Z"
+    },
     {
       "title": "Pokémon Pokopia actualizado a la versión 3.0.1, aquí están las notas completas del parche",
       "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
       "source": "Nintendo Life",
       "category": "Confirmado",
       "publishedAt": "2026-12-23T11:01:39Z"
-    },
-    {
-      "title": "La actualización de Nintendo Switch Sports Resort ya está disponible para Switch 2 (Versión 1.1.1)",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-23T11:01:37Z"
-    },
-    {
-      "title": "Hollow Knight: Silksong desvela su segunda expansión gratuita Steelslayer: primeros detalles y teaser",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/hollow-knight-silksong-desvela-su-segunda-expansion-gratuita-steelslayer-primeros-detalles-y-teaser/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-23T11:01:35Z"
     }
   ]
 }
