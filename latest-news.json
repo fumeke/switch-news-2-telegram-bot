@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-24T17:01:27.772955Z",
+  "updatedAt": "2026-12-24T19:31:21.317943Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Lanzamientos de juegos y ofertas en la eShop de Nintendo Switch 2 y Nintendo Switch esta semana (24/12/26, Europa y América)",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/lanzamientos-de-juegos-y-ofertas-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch-esta-semana-24-12-26-europa-y-america/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-24T17:01:26Z"
-    },
-    {
-      "title": "Gráficos japoneses: el dominio de Nintendo se mantiene a medida que se acerca el fin de año",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-24T17:01:25Z"
-    },
-    {
-      "title": "Los 26 del 26: Order of the Sinking Star, un juego de puzles inconmensurable",
-      "url": "https://vandal.elespanol.com/noticia/2026358007/los-26-del-26-order-of-the-sinking-star-un-juego-de-puzles-inconmensurable/",
+      "title": "Persona 4 Revival estrena nuevo tráiler de gameplay dedicado a los trajes alternativos",
+      "url": "https://vandal.elespanol.com/noticia/2026358017/persona-4-revival-estrena-nuevo-trailer-de-gameplay-dedicado-a-los-trajes-alternativos/",
       "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-24T14:01:33Z"
+      "publishedAt": "2026-12-24T19:31:20Z"
+    },
+    {
+      "title": "Final Fantasy VII Revelation permitirá ajustar y personalizar las interrupciones de Chadley y MAI",
+      "url": "https://vandal.elespanol.com/noticia/2026358019/final-fantasy-vii-revelation-permitira-ajustar-y-personalizar-las-interrupciones-de-chadley-y-mai/",
+      "source": "Vandal",
+      "category": "Rumor",
+      "publishedAt": "2026-12-24T19:31:18Z"
+    },
+    {
+      "title": "Nintendo recuerda cómo configurar Nintendo Switch 2 esta Navidad: el fallo con los cables y el paso que solo sale una vez",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-recuerda-como-configurar-nintendo-switch-2-esta-navidad-el-fallo-con-los-cables-y-el-paso-que-solo-sale-una-vez/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-24T19:31:16Z"
     }
   ]
 }
