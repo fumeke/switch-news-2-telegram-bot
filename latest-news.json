@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-24T08:01:10.835786Z",
+  "updatedAt": "2026-12-24T11:01:38.651691Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "El DLC de Resident Evil Requiem desvela su ajustado precio y Capcom explica la elección de su protagonista",
-      "url": "https://vandal.elespanol.com/noticia/2026357002/el-dlc-de-resident-evil-requiem-desvela-su-ajustado-precio-y-capcom-explica-la-eleccion-de-su-protagonista/",
+      "title": "Resident Evil Requiem Anniversary Edition ya se puede reservar y este es su precio y todo lo que incluye",
+      "url": "https://vandal.elespanol.com/noticia/2026357025/resident-evil-requiem-anniversary-edition-ya-se-puede-reservar-y-este-es-su-precio-y-todo-lo-que-incluye/",
       "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-23T19:31:25Z"
+      "category": "Rumor",
+      "publishedAt": "2026-12-24T11:01:37Z"
     },
     {
-      "title": "Sonic Racing CrossWorlds pone fecha a su próxima colaboración: personajes, circuito y vehículos de Evangelion",
-      "url": "https://vandal.elespanol.com/noticia/2026357004/sonic-racing-crossworlds-pone-fecha-a-su-proxima-colaboracion-personajes-circuito-y-vehiculos-de-evangelion/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-23T19:31:23Z"
-    },
-    {
-      "title": "Se filtran dos juegos de Bob Esponja para Switch 2: llegarán pronto, pero el formato físico es de tarjetas llave",
-      "url": "https://vandal.elespanol.com/noticia/2026357014/se-filtran-dos-juegos-de-bob-esponja-para-switch-2-llegaran-pronto-pero-el-formato-fisico-es-de-tarjetas-llave/",
-      "source": "Vandal",
+      "title": "THQ Nordic va a lanzar dos juegos más de Bob Esponja en Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-23T19:31:21Z"
+      "publishedAt": "2026-12-24T11:01:35Z"
+    },
+    {
+      "title": "Guía: ¿Tienes un nuevo Nintendo Switch 2? Esto es lo que debe hacer primero",
+      "url": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-24T11:01:34Z"
     }
   ]
 }
