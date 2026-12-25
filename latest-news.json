@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-25T17:01:27.482558Z",
+  "updatedAt": "2026-12-25T19:31:12.346260Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Eiji Aonuma, productor de Zelda, recuerda con cariño Nintendo 64 y cree que Switch 2 todavía tiene mucho potencial por explotar",
+      "url": "https://www.nintenderos.com/2026/12/eiji-aonuma-productor-de-zelda-recuerda-con-carino-nintendo-64-y-cree-que-switch-2-todavia-tiene-mucho-potencial-por-explotar/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-25T19:31:11Z"
+    },
+    {
+      "title": "Final Fantasy XIV mostrará en enero su renovado sistema de combate para la expansión Evercold",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/final-fantasy-xiv-mostrara-en-enero-su-renovado-sistema-de-combate-para-la-expansion-evercold/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-25T19:31:09Z"
+    },
     {
       "title": "Reseña: La llamada de Schrödinger (Switch 2): una narrativa emocionantemente bien contada, extraña y pesada",
       "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
       "source": "Nintendo Life",
       "category": "Noticia",
       "publishedAt": "2026-12-25T17:01:26Z"
-    },
-    {
-      "title": "10 juegos cortos y directos para Nintendo Switch 2 en Navidad",
-      "url": "https://www.nintenderos.com/2026/12/10-juegos-cortos-y-directos-para-nintendo-switch-2-en-navidad/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-25T17:01:24Z"
-    },
-    {
-      "title": "Nintendo Switch y Nintendo Switch 2 reciben nuevos descuentos tentadores con la promo navideña de Dotemu",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-y-nintendo-switch-2-reciben-nuevos-descuentos-tentadores-con-la-promo-navidena-de-dotemu/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-25T11:01:38Z"
     }
   ]
 }
