@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-25T08:01:12.118257Z",
+  "updatedAt": "2026-12-25T11:01:39.896250Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Nintendo Switch y Nintendo Switch 2 reciben nuevos descuentos tentadores con la promo navideña de Dotemu",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/nintendo-switch-y-nintendo-switch-2-reciben-nuevos-descuentos-tentadores-con-la-promo-navidena-de-dotemu/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-25T11:01:38Z"
+    },
+    {
+      "title": "Ya en Lidl el conjunto de periféricos gaming desde 6,99 euros",
+      "url": "https://www.vidaextra.com/seleccion/lidl-conjunto-perifericos-gaming-6-99-euros",
+      "source": "VidaExtra",
+      "category": "Rumor",
+      "publishedAt": "2026-12-25T11:01:36Z"
+    },
     {
       "title": "Este gran éxito de Nintendo vuelve a coronar la lista de los juegos más vendidos en Japón",
       "url": "https://vandal.elespanol.com/noticia/2026358020/este-gran-exito-de-nintendo-vuelve-a-coronar-la-lista-de-los-juegos-mas-vendidos-en-japon/",
       "source": "Vandal",
       "category": "Noticia",
       "publishedAt": "2026-12-24T20:03:52Z"
-    },
-    {
-      "title": "El jefe de Saber reafirma que Star Wars: Knights of the Old Republic Remake no se estrenará en Game PAss",
-      "url": "https://vandal.elespanol.com/noticia/2026358022/el-jefe-de-saber-reafirma-que-star-wars-knights-of-the-old-republic-remake-no-se-estrenara-en-game-pass/",
-      "source": "Vandal",
-      "category": "Rumor",
-      "publishedAt": "2026-12-24T20:03:50Z"
-    },
-    {
-      "title": "Activision responde a las dudas sobre las ventas de Modern Warfare 4 tras su ausencia de XBOX Game Pass",
-      "url": "https://vandal.elespanol.com/noticia/2026358025/activision-responde-a-las-dudas-sobre-las-ventas-de-modern-warfare-4-tras-su-ausencia-de-xbox-game-pass/",
-      "source": "Vandal",
-      "category": "Noticia",
-      "publishedAt": "2026-12-24T20:03:49Z"
     }
   ]
 }
