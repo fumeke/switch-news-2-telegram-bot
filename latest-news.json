@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T14:01:33.050972Z",
+  "updatedAt": "2026-12-28T19:31:28.364562Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Tema de conversación: nuestras predicciones de Nintendo y Switch 2 para 2027",
-      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
-      "source": "Nintendo Life",
+      "title": "El RPG revelación del año alcanza un nuevo hito de jugadores en Steam dos meses después de su estreno",
+      "url": "https://vandal.elespanol.com/noticia/2026362004/el-rpg-revelacion-del-ano-alcanza-un-nuevo-hito-de-jugadores-en-steam-dos-meses-despues-de-su-estreno/",
+      "source": "Vandal",
       "category": "Noticia",
-      "publishedAt": "2026-12-28T14:01:32Z"
+      "publishedAt": "2026-12-28T19:31:27Z"
     },
     {
-      "title": "GAME anuncia las ofertas Ya llegan los Reyes con un pack de Switch 2 y dos nuevas campanadas con mucho terror físico para PS5",
-      "url": "https://www.hobbyconsolas.com/videojuegos/game-anuncia-las-ofertas-ya-llegan-los-reyes-con-un-pack-switch-2-dos-nuevas-campanadas-con-mucho-terror-fisico-para-ps5_7078366_0.html",
-      "source": "Hobby Consolas",
+      "title": "Square Enix ya habla del final de Final Fantasy VII Revelation: \"Hay un misterio sin resolver del juego original\"",
+      "url": "https://www.vidaextra.com/rpg/square-enix-habla-final-final-fantasy-vii-revelation-hay-misterio-resolver-juego-original",
+      "source": "VidaExtra",
       "category": "Noticia",
-      "publishedAt": "2026-12-28T14:01:27Z"
+      "publishedAt": "2026-12-28T19:31:24Z"
     },
     {
-      "title": "El desarrollador de Rune Factory dice que los fanáticos tendrán que esperar \"un poco más\" para Rune Factory 6",
-      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-28T11:01:50Z"
+      "title": "Metroid Ravenous sería el único juego de Nintendo en cartucho físico tradicional en 2027 y el resto serían game key card, según las predicciones de IGN",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-seria-el-unico-juego-de-nintendo-en-cartucho-fisico-tradicional-en-2027-y-el-resto-serian-game-key-card-segun-las-predicciones-de-ign/",
+      "source": "Nintenderos",
+      "category": "Rumor",
+      "publishedAt": "2026-12-28T19:31:22Z"
     }
   ]
 }
