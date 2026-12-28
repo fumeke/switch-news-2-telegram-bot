@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-28T08:01:10.723903Z",
+  "updatedAt": "2026-12-28T11:01:51.876097Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Psicología y diseño: los creadores de Orbitals, sobre las dificultades de crear un juego cooperativo",
-      "url": "https://vandal.elespanol.com/noticia/2026361001/psicologia-y-diseno-los-creadores-de-orbitals-sobre-las-dificultades-de-crear-un-juego-cooperativo/",
-      "source": "Vandal",
+      "title": "El desarrollador de Rune Factory dice que los fanáticos tendrán que esperar \"un poco más\" para Rune Factory 6",
+      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-28T11:01:50Z"
+    },
+    {
+      "title": "Switch 2 La editora de videojuegos PM Studios afirma que ha convencido a «muchos» de sus socios para que eviten las tarjetas con claves de juegos",
+      "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-27T19:31:46Z"
+      "publishedAt": "2026-12-28T11:01:48Z"
     },
     {
-      "title": "Los 26 del 26: Call of Duty Modern Warfare 4, el regreso del shooter por todo lo alto",
-      "url": "https://vandal.elespanol.com/noticia/2026361005/los-26-del-26-call-of-duty-modern-warfare-4-el-regreso-del-shooter-por-todo-lo-alto/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-27T19:31:44Z"
-    },
-    {
-      "title": "Sonic Racing Crossworlds recibiría 9 personajes gratuitos en su segundo año de contenido, según Steam",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/sonic-racing-crossworlds-recibiria-9-personajes-gratuitos-en-su-segundo-ano-de-contenido-segun-steam/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-27T19:31:21Z"
+      "title": "Eiji Aonuma, el productor de Zelda, afirma que Nintendo Switch 2 \"tiene mucho potencial sin explotar\" y están viendo como aprovecharlo en futuros juegos",
+      "url": "https://www.hobbyconsolas.com/videojuegos/eiji-aonuma-productor-zelda-afirma-que-nintendo-switch-2-tiene-mucho-potencial-sin-explotar-estan-viendo-como-aprovecharlo-futuros-juegos_7078158_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-28T11:01:46Z"
     }
   ]
 }
