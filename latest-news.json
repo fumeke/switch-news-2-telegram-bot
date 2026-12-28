@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-28T19:31:28.364562Z",
+  "updatedAt": "2026-12-28T20:01:22.168430Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Los juegos más descargados de Nintendo Switch y Switch 2 en Japón en 2026 muestran que Pokémon y los clásicos de Nintendo arrasan en ambas consolas",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-juegos-mas-descargados-nintendo-switch-switch-2-japon-2026-muestran-que-pokemon-los-clasicos-nintendo-arrasan-ambas-consolas_7078502_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2026-12-28T20:01:19Z"
+    },
     {
       "title": "El RPG revelación del año alcanza un nuevo hito de jugadores en Steam dos meses después de su estreno",
       "url": "https://vandal.elespanol.com/noticia/2026362004/el-rpg-revelacion-del-ano-alcanza-un-nuevo-hito-de-jugadores-en-steam-dos-meses-despues-de-su-estreno/",
@@ -15,13 +22,6 @@
       "source": "VidaExtra",
       "category": "Noticia",
       "publishedAt": "2026-12-28T19:31:24Z"
-    },
-    {
-      "title": "Metroid Ravenous sería el único juego de Nintendo en cartucho físico tradicional en 2027 y el resto serían game key card, según las predicciones de IGN",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/metroid-ravenous-seria-el-unico-juego-de-nintendo-en-cartucho-fisico-tradicional-en-2027-y-el-resto-serian-game-key-card-segun-las-predicciones-de-ign/",
-      "source": "Nintenderos",
-      "category": "Rumor",
-      "publishedAt": "2026-12-28T19:31:22Z"
     }
   ]
 }
