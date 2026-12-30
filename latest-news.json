@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-30T11:01:45.133381Z",
+  "updatedAt": "2026-12-30T14:01:59.992167Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Onimusha: Way of the Sword utilizó armas pesadas y estas exigentes sesiones de captura de movimiento para lograr combates realistas",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/onimusha-way-of-the-sword-utilizo-armas-pesadas-y-estas-exigentes-sesiones-de-captura-de-movimiento-para-lograr-combates-realistas/",
+      "title": "Final Fantasy VII Revelation confirma nuevos detalles sobre Cid como personaje jugable",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/final-fantasy-vii-revelation-confirma-nuevos-detalles-sobre-cid-como-personaje-jugable/",
       "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-30T11:01:44Z"
-    },
-    {
-      "title": "Capcom quiere ampliar el universo de Resident Evil con nuevas historias protagonizadas por otros personajes de la saga",
-      "url": "https://www.nintenderos.com/2026/12/capcom-quiere-ampliar-el-universo-de-resident-evil-con-nuevas-historias-protagonizadas-por-otros-personajes-de-la-saga/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-30T11:01:42Z"
-    },
-    {
-      "title": "Se anuncia la actualización del profesor Layton y el nuevo mundo de Steam para Switch 1 y 2, aquí están las notas del parche",
-      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
-      "source": "Nintendo Life",
       "category": "Confirmado",
-      "publishedAt": "2026-12-30T11:01:39Z"
+      "publishedAt": "2026-12-30T14:01:58Z"
+    },
+    {
+      "title": "Amazon España baja hasta su mínimo histórico el precio de Zelda: Ocarina of Time para Nintendo Switch 2",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/amazon-espana-baja-hasta-su-minimo-historico-el-precio-de-zelda-ocarina-of-time-para-nintendo-switch-2/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-30T14:01:56Z"
+    },
+    {
+      "title": "\"Es una mierda\": Rockstar ha nerfeado la relación entre Jason y Lucia en GTA 6 sin avisar a nadie",
+      "url": "https://www.vidaextra.com/accion/mierda-rockstar-ha-nerfeado-relacion-jason-lucia-gta-6-avisar-a-nadie",
+      "source": "VidaExtra",
+      "category": "Noticia",
+      "publishedAt": "2026-12-30T14:01:54Z"
     }
   ]
 }
