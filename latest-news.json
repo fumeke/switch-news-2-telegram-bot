@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-30T17:01:26.572719Z",
+  "updatedAt": "2026-12-30T19:31:15.345670Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Es uno de los mayores fenómenos virales de 2026 y ya ha vendido más de 22 millones de unidades",
+      "url": "https://vandal.elespanol.com/noticia/2026364015/es-uno-de-los-mayores-fenomenos-virales-de-2026-y-ya-ha-vendido-mas-de-22-millones-de-unidades/",
+      "source": "Vandal",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-30T19:31:13Z"
+    },
     {
       "title": "Final Fantasy VII Revelation confirma nuevos detalles sobre Cid como personaje jugable",
       "url": "https://www.nintenderos.com/nintendo-switch-2/final-fantasy-vii-revelation-confirma-nuevos-detalles-sobre-cid-como-personaje-jugable/",
@@ -15,13 +22,6 @@
       "source": "Nintenderos",
       "category": "Noticia",
       "publishedAt": "2026-12-30T14:01:56Z"
-    },
-    {
-      "title": "\"Es una mierda\": Rockstar ha nerfeado la relación entre Jason y Lucia en GTA 6 sin avisar a nadie",
-      "url": "https://www.vidaextra.com/accion/mierda-rockstar-ha-nerfeado-relacion-jason-lucia-gta-6-avisar-a-nadie",
-      "source": "VidaExtra",
-      "category": "Noticia",
-      "publishedAt": "2026-12-30T14:01:54Z"
     }
   ]
 }
