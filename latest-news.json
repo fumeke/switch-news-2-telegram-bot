@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-30T08:01:22.829015Z",
+  "updatedAt": "2026-12-30T11:01:45.133381Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Saber explica por qué el remake de Star Wars KOTOR cambió de estudio: 'Se habían chocado con un muro'",
-      "url": "https://vandal.elespanol.com/noticia/2026363011/saber-explica-por-que-el-remake-de-star-wars-kotor-cambio-de-estudio-se-habian-chocado-con-un-muro/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-29T20:01:32Z"
-    },
-    {
-      "title": "Si pagas tus impuestos en Japón, puedes conseguir gratis el aclamado Village in the Shade",
-      "url": "https://vandal.elespanol.com/noticia/2026363014/si-pagas-tus-impuestos-en-japon-puedes-conseguir-gratis-el-aclamado-village-in-the-shade/",
-      "source": "Vandal",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-29T20:01:30Z"
-    },
-    {
-      "title": "GTA 6 domina las ventas británicas en la semana de Navidad junto a EA Sports FC y Switch Sports Resort",
-      "url": "https://vandal.elespanol.com/noticia/2026363019/gta-6-domina-las-ventas-britanicas-en-la-semana-de-navidad-junto-a-ea-sports-fc-y-switch-sports-resort/",
-      "source": "Vandal",
+      "title": "Onimusha: Way of the Sword utilizó armas pesadas y estas exigentes sesiones de captura de movimiento para lograr combates realistas",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/onimusha-way-of-the-sword-utilizo-armas-pesadas-y-estas-exigentes-sesiones-de-captura-de-movimiento-para-lograr-combates-realistas/",
+      "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-29T20:01:28Z"
+      "publishedAt": "2026-12-30T11:01:44Z"
+    },
+    {
+      "title": "Capcom quiere ampliar el universo de Resident Evil con nuevas historias protagonizadas por otros personajes de la saga",
+      "url": "https://www.nintenderos.com/2026/12/capcom-quiere-ampliar-el-universo-de-resident-evil-con-nuevas-historias-protagonizadas-por-otros-personajes-de-la-saga/",
+      "source": "Nintenderos",
+      "category": "Noticia",
+      "publishedAt": "2026-12-30T11:01:42Z"
+    },
+    {
+      "title": "Se anuncia la actualización del profesor Layton y el nuevo mundo de Steam para Switch 1 y 2, aquí están las notas del parche",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+      "source": "Nintendo Life",
+      "category": "Confirmado",
+      "publishedAt": "2026-12-30T11:01:39Z"
     }
   ]
 }
