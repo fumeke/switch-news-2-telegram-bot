@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-30T19:31:15.345670Z",
+  "updatedAt": "2026-12-30T20:01:30.712468Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
+    {
+      "title": "Los próximos Resident Evil podrían mezclar personajes conocidos y nuevos como en Requiem, dice su productor",
+      "url": "https://vandal.elespanol.com/noticia/2026364028/los-proximos-resident-evil-podrian-mezclar-personajes-conocidos-y-nuevos-como-en-requiem-dice-su-productor/",
+      "source": "Vandal",
+      "category": "Rumor",
+      "publishedAt": "2026-12-30T20:01:27Z"
+    },
+    {
+      "title": "Así es el espectacular amiibo de Samus que incluirá la edición coleccionista de Metroid Ravenous",
+      "url": "https://vandal.elespanol.com/noticia/2026364031/asi-es-el-espectacular-amiibo-de-samus-que-incluira-la-edicion-coleccionista-de-metroid-ravenous/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-30T20:01:25Z"
+    },
     {
       "title": "Es uno de los mayores fenómenos virales de 2026 y ya ha vendido más de 22 millones de unidades",
       "url": "https://vandal.elespanol.com/noticia/2026364015/es-uno-de-los-mayores-fenomenos-virales-de-2026-y-ya-ha-vendido-mas-de-22-millones-de-unidades/",
       "source": "Vandal",
       "category": "Confirmado",
       "publishedAt": "2026-12-30T19:31:13Z"
-    },
-    {
-      "title": "Final Fantasy VII Revelation confirma nuevos detalles sobre Cid como personaje jugable",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/final-fantasy-vii-revelation-confirma-nuevos-detalles-sobre-cid-como-personaje-jugable/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-30T14:01:58Z"
-    },
-    {
-      "title": "Amazon España baja hasta su mínimo histórico el precio de Zelda: Ocarina of Time para Nintendo Switch 2",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/amazon-espana-baja-hasta-su-minimo-historico-el-precio-de-zelda-ocarina-of-time-para-nintendo-switch-2/",
-      "source": "Nintenderos",
-      "category": "Noticia",
-      "publishedAt": "2026-12-30T14:01:56Z"
     }
   ]
 }
