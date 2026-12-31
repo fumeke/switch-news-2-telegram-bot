@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-31T14:01:36.839401Z",
+  "updatedAt": "2026-12-31T17:01:32.844530Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Las mejores ofertas de Nintendo Switch y Switch 2 en la eShop de esta semana (31/12/2026)",
-      "url": "https://vandal.elespanol.com/noticia/2026365003/las-mejores-ofertas-de-nintendo-switch-y-switch-2-en-la-eshop-de-esta-semana-31122026/",
-      "source": "Vandal",
+      "title": "Lanzamientos de juegos y ofertas en la eShop de Nintendo Switch 2 y Nintendo Switch esta semana (31/12/26, Europa y América)",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/lanzamientos-de-juegos-y-ofertas-en-la-eshop-de-nintendo-switch-2-y-nintendo-switch-esta-semana-31-12-26-europa-y-america/",
+      "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2026-12-31T14:01:35Z"
+      "publishedAt": "2026-12-31T17:01:31Z"
+    },
+    {
+      "title": "El horror de intercambio de cuerpos del creador de Silent Hill ha sido clasificado para Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "source": "Nintendo Life",
+      "category": "Noticia",
+      "publishedAt": "2026-12-31T17:01:30Z"
     },
     {
       "title": "Estos son los videojuegos más vendidos en Japón en 2026: Nintendo domina el podio",
@@ -15,13 +22,6 @@
       "source": "Vandal",
       "category": "Noticia",
       "publishedAt": "2026-12-31T14:01:33Z"
-    },
-    {
-      "title": "Opinión: Ya tuve suficiente, voy a desechar el trabajo pendiente en 2027",
-      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
-      "source": "Nintendo Life",
-      "category": "Noticia",
-      "publishedAt": "2026-12-31T14:01:31Z"
     }
   ]
 }
