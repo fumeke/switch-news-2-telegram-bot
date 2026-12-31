@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-31T11:01:42.746014Z",
+  "updatedAt": "2026-12-31T14:01:36.839401Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Aquí están los juegos físicos más vendidos en Japón en 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "title": "Las mejores ofertas de Nintendo Switch y Switch 2 en la eShop de esta semana (31/12/2026)",
+      "url": "https://vandal.elespanol.com/noticia/2026365003/las-mejores-ofertas-de-nintendo-switch-y-switch-2-en-la-eshop-de-esta-semana-31122026/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-31T14:01:35Z"
+    },
+    {
+      "title": "Estos son los videojuegos más vendidos en Japón en 2026: Nintendo domina el podio",
+      "url": "https://vandal.elespanol.com/noticia/2026365008/estos-son-los-videojuegos-mas-vendidos-en-japon-en-2026-nintendo-domina-el-podio/",
+      "source": "Vandal",
+      "category": "Noticia",
+      "publishedAt": "2026-12-31T14:01:33Z"
+    },
+    {
+      "title": "Opinión: Ya tuve suficiente, voy a desechar el trabajo pendiente en 2027",
+      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
       "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-31T11:01:41Z"
-    },
-    {
-      "title": "Tetsuya Nomura revela que comenzó a trabajar en el remake de Final Fantasy VII años antes de su desarrollo oficial y Yoshinori Kitase celebra el sistema FITS de Revelation",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/tetsuya-nomura-revela-que-comenzo-a-trabajar-en-el-remake-de-final-fantasy-vii-anos-antes-de-su-desarrollo-oficial-y-yoshinori-kitase-celebra-el-sistema-fits-de-revelation/",
-      "source": "Nintenderos",
-      "category": "Confirmado",
-      "publishedAt": "2026-12-31T11:01:39Z"
-    },
-    {
-      "title": "Uno de los mejores juegos de acción y terror de 2024 podría llegar a Nintendo Switch 2 tras aparecer listado por edades en Taiwán",
-      "url": "https://www.nintenderos.com/nintendo-switch-2/uno-de-los-mejores-juegos-de-accion-y-terror-de-2024-podria-llegar-a-nintendo-switch-2-tras-aparecer-listado-por-edades-en-taiwan/",
-      "source": "Nintenderos",
-      "category": "Rumor",
-      "publishedAt": "2026-12-31T11:01:37Z"
+      "publishedAt": "2026-12-31T14:01:31Z"
     }
   ]
 }
