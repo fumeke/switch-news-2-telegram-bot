@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-31T08:01:12.221812Z",
+  "updatedAt": "2026-12-31T11:01:42.746014Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Los próximos Resident Evil podrían mezclar personajes conocidos y nuevos como en Requiem, dice su productor",
-      "url": "https://vandal.elespanol.com/noticia/2026364028/los-proximos-resident-evil-podrian-mezclar-personajes-conocidos-y-nuevos-como-en-requiem-dice-su-productor/",
-      "source": "Vandal",
-      "category": "Rumor",
-      "publishedAt": "2026-12-30T20:01:27Z"
-    },
-    {
-      "title": "Así es el espectacular amiibo de Samus que incluirá la edición coleccionista de Metroid Ravenous",
-      "url": "https://vandal.elespanol.com/noticia/2026364031/asi-es-el-espectacular-amiibo-de-samus-que-incluira-la-edicion-coleccionista-de-metroid-ravenous/",
-      "source": "Vandal",
+      "title": "Aquí están los juegos físicos más vendidos en Japón en 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "source": "Nintendo Life",
       "category": "Noticia",
-      "publishedAt": "2026-12-30T20:01:25Z"
+      "publishedAt": "2026-12-31T11:01:41Z"
     },
     {
-      "title": "Es uno de los mayores fenómenos virales de 2026 y ya ha vendido más de 22 millones de unidades",
-      "url": "https://vandal.elespanol.com/noticia/2026364015/es-uno-de-los-mayores-fenomenos-virales-de-2026-y-ya-ha-vendido-mas-de-22-millones-de-unidades/",
-      "source": "Vandal",
+      "title": "Tetsuya Nomura revela que comenzó a trabajar en el remake de Final Fantasy VII años antes de su desarrollo oficial y Yoshinori Kitase celebra el sistema FITS de Revelation",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/tetsuya-nomura-revela-que-comenzo-a-trabajar-en-el-remake-de-final-fantasy-vii-anos-antes-de-su-desarrollo-oficial-y-yoshinori-kitase-celebra-el-sistema-fits-de-revelation/",
+      "source": "Nintenderos",
       "category": "Confirmado",
-      "publishedAt": "2026-12-30T19:31:13Z"
+      "publishedAt": "2026-12-31T11:01:39Z"
+    },
+    {
+      "title": "Uno de los mejores juegos de acción y terror de 2024 podría llegar a Nintendo Switch 2 tras aparecer listado por edades en Taiwán",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/uno-de-los-mejores-juegos-de-accion-y-terror-de-2024-podria-llegar-a-nintendo-switch-2-tras-aparecer-listado-por-edades-en-taiwan/",
+      "source": "Nintenderos",
+      "category": "Rumor",
+      "publishedAt": "2026-12-31T11:01:37Z"
     }
   ]
 }
