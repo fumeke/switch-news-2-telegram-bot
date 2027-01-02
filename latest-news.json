@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2027-01-02T08:01:18.633630Z",
+  "updatedAt": "2027-01-02T11:01:40.495852Z",
   "channelUrl": "https://t.me/switch2noticias",
   "news": [
     {
-      "title": "Próximos lanzamientos de videojuegos en 2027: los más esperados",
-      "url": "https://www.vidaextra.com/industria/proximos-lanzamientos-videojuegos-2027-esperados",
-      "source": "VidaExtra",
-      "category": "Rumor",
-      "publishedAt": "2027-01-01T14:01:16Z"
-    },
-    {
-      "title": "Guía: Próximos juegos y accesorios Nintendo Switch 2 para enero y febrero de 2027",
-      "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
-      "source": "Nintendo Life",
-      "category": "Confirmado",
-      "publishedAt": "2027-01-01T14:01:14Z"
-    },
-    {
-      "title": "Nintendo Switch 2: los juegos más esperados de 2027. ¡Un año para soñar a lo grande!",
-      "url": "https://www.nextn.es/2027/01/nintendo-switch-2-los-juegos-mas-esperados-de-2027-un-ano-para-sonar-a-lo-grande/",
-      "source": "NextN",
+      "title": "Conoce los 10 juegos de Nintendo Switch 2 mejor valorados de 2026 en Metacritic",
+      "url": "https://www.nintenderos.com/nintendo-switch-2/conoce-los-10-juegos-de-nintendo-switch-2-mejor-valorados-de-2026-en-metacritic/",
+      "source": "Nintenderos",
       "category": "Noticia",
-      "publishedAt": "2027-01-01T11:01:35Z"
+      "publishedAt": "2027-01-02T11:01:39Z"
+    },
+    {
+      "title": "Todos los juegos de Nintendo Switch 2 lanzados en Tarjeta Llave, o Game-Key Card, hasta la fecha (diciembre de 2026)",
+      "url": "https://www.hobbyconsolas.com/videojuegos/todos-juegos-nintendo-switch-2-lanzados-tarjeta-llave-game-key-card-confirmados-1453958_6887936_0.html",
+      "source": "Hobby Consolas",
+      "category": "Noticia",
+      "publishedAt": "2027-01-02T11:01:37Z"
+    },
+    {
+      "title": "Tetsuya Nomura recuerda el desarrollo de Final Fantasy VII y asegura que el equipo simplemente se divertía haciendo lo que quería",
+      "url": "https://www.nintenderos.com/2027/01/tetsuya-nomura-recuerda-el-desarrollo-de-final-fantasy-vii-y-asegura-que-el-equipo-simplemente-se-divertia-haciendo-lo-que-queria/",
+      "source": "Nintenderos",
+      "category": "Confirmado",
+      "publishedAt": "2027-01-02T11:01:36Z"
     }
   ]
 }
